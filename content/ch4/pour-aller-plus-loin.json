@@ -1,0 +1,24 @@
+{
+  "type": "pour-aller-plus-loin",
+  "chapter": "ch4",
+  "chapter_label": {
+    "fr": "Chapitre 4",
+    "en": "Chapter 4",
+    "ar": "الفصل الرابع"
+  },
+  "fr": {
+    "title": "Le Groupe Casablanca",
+    "subtitle": "Art et architecture au service de la modernité",
+    "body": "À remplacer : copiez ici le texte complémentaire en français.\n\nDeuxième paragraphe."
+  },
+  "en": {
+    "title": "The Casablanca Group",
+    "subtitle": "Art and architecture in the service of modernity",
+    "body": "Replace this text: paste the complementary text in English here.\n\nSecond paragraph."
+  },
+  "ar": {
+    "title": "مجموعة الدار البيضاء",
+    "subtitle": "الفن والعمارة في خدمة الحداثة",
+    "body": "استبدل هذا النص: الصق النص التكميلي باللغة العربية هنا.\n\nفقرة ثانية."
+  }
+}

@@ -1,0 +1,551 @@
+/* ============================================================
+   PAGE-TYPES.CSS — Mobile-first.
+   Styles par défaut = mobile. @media (min-width: 640px) = desktop.
+   ============================================================ */
+
+/* ---------- Élément commun : étiquette de type ---------- */
+.page-tag {
+  display: inline-block;
+  background-color: var(--color-tag-bg);
+  color: var(--color-tag-text);
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.7rem;
+  border-radius: 2px;
+  margin-bottom: 1.25rem;
+}
+
+/* ---------- Élément commun : titre de chapitre ---------- */
+.chapter-label {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 0.4rem;
+  opacity: 0.8;
+}
+
+/* ---------- Élément commun : séparateur ---------- */
+.page-divider {
+  border: none;
+  border-top: 1px solid var(--color-border);
+  margin: 1.75rem 0;
+}
+
+/* ============================================================
+   TYPE 1 : TEXTE DE SALLE
+   ============================================================ */
+.page-texte-salle .page-title {
+  font-family: var(--font-heading);
+  /* Mobile : titre plus petit */
+  font-size: 1.6rem;
+  font-weight: normal;
+  color: var(--color-text);
+  border-bottom: 2px solid var(--color-accent);
+  padding-bottom: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .page-texte-salle .page-title {
+    font-size: 2rem;
+  }
+}
+
+.page-texte-salle .page-body {
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+.page-texte-salle .page-body p {
+  margin-bottom: 1.2em;
+}
+
+/* ============================================================
+   TYPE 2 : POUR ALLER PLUS LOIN
+   ============================================================ */
+.page-pour-aller-plus-loin .page-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.page-pour-aller-plus-loin .page-icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  color: var(--color-tag-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-top: 0.1rem;
+}
+
+@media (min-width: 640px) {
+  .page-pour-aller-plus-loin .page-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 1.5rem;
+  }
+}
+
+.page-pour-aller-plus-loin .page-title {
+  font-family: var(--font-heading);
+  font-size: 1.45rem;
+  font-weight: normal;
+  color: var(--color-text);
+}
+
+@media (min-width: 640px) {
+  .page-pour-aller-plus-loin .page-title {
+    font-size: 1.75rem;
+  }
+}
+
+.page-pour-aller-plus-loin .page-subtitle {
+  font-size: 0.88rem;
+  color: var(--color-accent);
+  margin-top: 0.2rem;
+}
+
+.page-pour-aller-plus-loin .page-body {
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.page-pour-aller-plus-loin .page-body p {
+  margin-bottom: 1.2em;
+}
+
+/* ============================================================
+   TYPE 3 : CARTEL DÉVELOPPÉ
+   ============================================================ */
+.page-cartel .artwork-image-wrap {
+  /* Image bord à bord sur mobile : annuler le padding du parent */
+  margin-left: -1rem;
+  margin-right: -1rem;
+  margin-top: -1.75rem;
+  margin-bottom: 1.75rem;
+  background-color: var(--color-border);
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .page-cartel .artwork-image-wrap {
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 2rem;
+  }
+}
+
+.page-cartel .artwork-image {
+  width: 100%;
+  /* Hauteur max plus petite sur mobile */
+  max-height: 340px;
+  object-fit: contain;
+}
+
+@media (min-width: 640px) {
+  .page-cartel .artwork-image {
+    max-height: 520px;
+  }
+}
+
+.page-cartel .artwork-image-wrap.no-image {
+  height: 160px;
+  color: var(--color-text);
+  opacity: 0.3;
+  font-size: 0.85rem;
+}
+
+.page-cartel .page-title {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: normal;
+  color: var(--color-text);
+  margin-bottom: 0.2rem;
+}
+
+@media (min-width: 640px) {
+  .page-cartel .page-title {
+    font-size: 1.6rem;
+  }
+}
+
+.page-cartel .artist-name {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  color: var(--color-accent);
+  margin-bottom: 1.25rem;
+  font-style: italic;
+}
+
+@media (min-width: 640px) {
+  .page-cartel .artist-name {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* Tableau du cartel */
+.cartel-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.75rem;
+  font-size: 0.88rem;
+}
+
+.cartel-table tr {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.cartel-table td {
+  padding: 0.5rem 0;
+  vertical-align: top;
+}
+
+/* Sur mobile : libellé au-dessus de la valeur */
+.cartel-table td:first-child {
+  display: block;
+  color: var(--color-accent);
+  font-weight: 600;
+  padding-bottom: 0;
+  padding-top: 0.55rem;
+  white-space: normal;
+}
+
+.cartel-table td:last-child {
+  display: block;
+  padding-top: 0.2rem;
+  padding-bottom: 0.55rem;
+}
+
+/* Sur desktop : libellé à gauche */
+@media (min-width: 640px) {
+  .cartel-table tr {
+    display: table-row;
+  }
+  .cartel-table td {
+    display: table-cell;
+    padding: 0.55rem 0;
+  }
+  .cartel-table td:first-child {
+    display: table-cell;
+    width: 38%;
+    padding-right: 1rem;
+    padding-top: 0.55rem;
+    padding-bottom: 0.55rem;
+    white-space: nowrap;
+  }
+  .cartel-table td:last-child {
+    display: table-cell;
+    padding-top: 0.55rem;
+    padding-bottom: 0.55rem;
+  }
+  body.rtl .cartel-table td:first-child {
+    padding-right: 0;
+    padding-left: 1rem;
+  }
+}
+
+.cartel-notice {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.cartel-notice p {
+  margin-bottom: 1em;
+}
+
+.cartel-extended-title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  color: var(--color-accent);
+  margin-bottom: 0.85rem;
+  margin-top: 0.4rem;
+}
+
+.cartel-extended {
+  font-size: 0.97rem;
+  line-height: 1.8;
+  border-left: 3px solid var(--color-accent);
+  padding-left: 1rem;
+}
+
+body.rtl .cartel-extended {
+  border-left: none;
+  border-right: 3px solid var(--color-accent);
+  padding-left: 0;
+  padding-right: 1rem;
+}
+
+.cartel-extended p {
+  margin-bottom: 1.15em;
+}
+
+/* ============================================================
+   TYPE 4 : FOCUS ARTISTE
+   ============================================================ */
+.page-focus .focus-image-wrap {
+  /* Image bord à bord sur mobile */
+  margin-left: -1rem;
+  margin-right: -1rem;
+  margin-top: -1.75rem;
+  margin-bottom: 1.75rem;
+}
+
+@media (min-width: 640px) {
+  .page-focus .focus-image-wrap {
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 2rem;
+  }
+}
+
+.page-focus .focus-image {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  object-position: top;
+}
+
+@media (min-width: 640px) {
+  .page-focus .focus-image {
+    max-height: 480px;
+  }
+}
+
+.page-focus .page-title {
+  font-family: var(--font-heading);
+  font-size: 1.65rem;
+  font-weight: normal;
+  color: var(--color-text);
+  margin-bottom: 0.2rem;
+}
+
+@media (min-width: 640px) {
+  .page-focus .page-title {
+    font-size: 1.9rem;
+  }
+}
+
+.page-focus .page-subtitle {
+  font-size: 0.9rem;
+  color: var(--color-accent);
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.page-focus .page-body {
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+.page-focus .page-body p {
+  margin-bottom: 1.2em;
+}
+
+/* ============================================================
+   SOUS-TITRES DE SECTION dans les corps de texte
+   (utilisés dans Pour aller plus loin)
+   ============================================================ */
+.page-body h3 {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--color-accent);
+  margin-top: 2rem;
+  margin-bottom: 0.6rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* ============================================================
+   CARTES DE NAVIGATION — rubriques liées au chapitre
+   (affichées en bas de la page texte de salle)
+   ============================================================ */
+.related-pages {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid var(--color-border);
+}
+
+.related-pages-title {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-accent);
+  margin-bottom: 1rem;
+}
+
+.related-pages-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+}
+
+@media (min-width: 640px) {
+  .related-pages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.related-page-card {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  text-decoration: none;
+  color: var(--color-text);
+  transition: border-color 0.15s, background-color 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.related-page-card:hover,
+.related-page-card:active {
+  border-color: var(--color-accent);
+  background-color: rgba(0,0,0,0.02);
+  color: var(--color-text);
+}
+
+.related-page-card-icon {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  background-color: var(--color-tag-bg);
+  color: var(--color-tag-text);
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.related-page-card-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.related-page-card-type {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-accent);
+  margin-bottom: 0.2rem;
+}
+
+.related-page-card-label {
+  font-size: 0.92rem;
+  line-height: 1.3;
+  font-weight: 500;
+  /* Éviter le débordement sur petits écrans */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ============================================================
+   BARRE DE NAVIGATION (retour au chapitre / page suivante)
+   ============================================================ */
+.page-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 0.75rem;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.page-nav-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  text-decoration: none;
+  color: var(--color-text);
+  transition: border-color 0.15s, background-color 0.15s;
+  -webkit-tap-highlight-color: transparent;
+  max-width: 48%;
+  min-width: 0;
+}
+
+.page-nav-btn:hover,
+.page-nav-btn:active {
+  border-color: var(--color-accent);
+  color: var(--color-text);
+}
+
+.page-nav-btn-label {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-accent);
+  white-space: nowrap;
+}
+
+.page-nav-btn-sub {
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.3;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+/* Retour (gauche en LTR) — flèche avant le label */
+.page-nav-back .page-nav-btn-label::before { content: '← '; }
+
+/* Suivant (droite en LTR) — aligné à droite, flèche après */
+.page-nav-next {
+  text-align: end;
+  margin-inline-start: auto;
+}
+.page-nav-next .page-nav-btn-label::after { content: ' →'; }
+
+/* RTL : inverser les flèches */
+body.rtl .page-nav-back .page-nav-btn-label::before { content: '→ '; }
+body.rtl .page-nav-next .page-nav-btn-label::after  { content: ' ←'; }
+body.rtl .page-nav-next { margin-inline-start: 0; margin-inline-end: auto; }
+
+/* Menu : titre de chapitre cliquable (la couleur vient déjà de base.css) */
+.menu-chapter-title {
+  display: block;
+  text-decoration: none;
+}
+
+/* ============================================================
+   ANIMATION D'ENTRÉE (subtile)
+   ============================================================ */
+.page-texte-salle,
+.page-pour-aller-plus-loin,
+.page-cartel,
+.page-focus {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parcours Digital</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/page-types.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="lang-switcher" id="langSwitcher" aria-label="Langue">
+        <button class="lang-btn" data-lang="ar">ع</button>
+        <button class="lang-btn" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="side-menu" id="sideMenu" aria-hidden="true">
+    <div class="menu-header">
+      <button class="menu-close" id="menuClose" aria-label="Fermer le menu">✕</button>
+    </div>
+    <div class="menu-content" id="menuContent">
+      <!-- Généré par JS -->
+    </div>
+  </nav>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main class="page-content" id="content">
+    <div class="loading" id="loading">
+      <div class="loading-spinner"></div>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

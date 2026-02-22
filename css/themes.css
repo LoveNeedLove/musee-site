@@ -1,0 +1,104 @@
+/* ============================================================
+   THEMES.CSS — Variables CSS par chapitre
+   ============================================================
+   Pour modifier la charte graphique d'un chapitre :
+   1. Trouvez la classe .chapter-chN correspondante
+   2. Modifiez les valeurs des variables
+   3. Les polices Google Fonts sont chargées automatiquement si
+      vous les ajoutez dans la valeur de --font-heading ou --font-body
+      (pensez à ajouter le lien <link> dans index.html)
+
+   Variables disponibles :
+     --color-bg       : couleur de fond de page
+     --color-text     : couleur du texte principal
+     --color-accent   : couleur d'accentuation (titres, bordures, liens)
+     --color-border   : couleur des séparateurs/bordures
+     --color-tag-bg   : fond des étiquettes de type de page
+     --color-tag-text : texte des étiquettes
+     --font-heading   : police des titres
+     --font-body      : police du corps de texte
+     --font-size-base : taille de base du texte
+   ============================================================ */
+
+/* ---------- Valeurs par défaut (appliquées à tout le site) ---------- */
+:root {
+  --color-bg:       #f9f6f1;
+  --color-text:     #1c1c1c;
+  --color-accent:   #7a6248;
+  --color-border:   #ddd4c0;
+  --color-tag-bg:   #7a6248;
+  --color-tag-text: #ffffff;
+  --font-heading:   Georgia, 'Times New Roman', serif;
+  --font-body:      'Helvetica Neue', Arial, sans-serif;
+  --font-size-base: 1rem;
+}
+
+/* ============================================================
+   CHAPITRES — Modifier les valeurs ci-dessous pour personnaliser
+   ============================================================ */
+
+/* --- Chapitre 1 --- */
+.chapter-ch1 {
+  --color-accent:   #8b6914;
+  --color-tag-bg:   #8b6914;
+}
+
+/* --- Chapitre 2 --- */
+.chapter-ch2 {
+  --color-accent:   #5c7a4e;
+  --color-tag-bg:   #5c7a4e;
+}
+
+/* --- Chapitre 3 --- */
+.chapter-ch3 {
+  --color-accent:   #6b4c8a;
+  --color-tag-bg:   #6b4c8a;
+}
+
+/* --- Chapitre 4 --- */
+.chapter-ch4 {
+  --color-accent:   #b5451b;
+  --color-tag-bg:   #b5451b;
+}
+
+/* --- Chapitre 5 --- */
+.chapter-ch5 {
+  --color-accent:   #1b5e8a;
+  --color-tag-bg:   #1b5e8a;
+}
+
+/* --- Chapitre 6 --- */
+.chapter-ch6 {
+  --color-accent:   #7a3030;
+  --color-tag-bg:   #7a3030;
+}
+
+/* --- Chapitre 7 --- */
+.chapter-ch7 {
+  --color-accent:   #2e6b5e;
+  --color-tag-bg:   #2e6b5e;
+}
+
+/* --- Chapitre 8 --- */
+.chapter-ch8 {
+  --color-accent:   #3d3d8a;
+  --color-tag-bg:   #3d3d8a;
+}
+
+/* --- Chapitre 9 --- */
+.chapter-ch9 {
+  --color-accent:   #7a5e1a;
+  --color-tag-bg:   #7a5e1a;
+}
+
+/* --- Chapitre 10 --- */
+.chapter-ch10 {
+  --color-accent:   #4a7a4a;
+  --color-tag-bg:   #4a7a4a;
+}
+
+/* --- Chapitre 11 --- */
+.chapter-ch11 {
+  --color-accent:   #7a1a5e;
+  --color-tag-bg:   #7a1a5e;
+}

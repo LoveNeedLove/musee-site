@@ -1,0 +1,26 @@
+{
+  "type": "focus",
+  "chapter": "ch4",
+  "slug": "belkahia",
+  "image": "images/ch4/Belkahia.jpg",
+  "chapter_label": {
+    "fr": "Chapitre 4",
+    "en": "Chapter 4",
+    "ar": "الفصل الرابع"
+  },
+  "fr": {
+    "title": "Farid Belkahia",
+    "subtitle": "Casablanca, 1934 — Marrakech, 2014",
+    "body": "À remplacer : texte consacré à l'artiste en français.\n\nVous pouvez y inclure sa biographie, son parcours artistique, ses influences, et les enjeux de son travail.\n\nTroisième paragraphe."
+  },
+  "en": {
+    "title": "Farid Belkahia",
+    "subtitle": "Casablanca, 1934 — Marrakech, 2014",
+    "body": "Replace this text: artist-dedicated text in English.\n\nYou may include biography, artistic journey, influences, and themes.\n\nThird paragraph."
+  },
+  "ar": {
+    "title": "فريد بلقاية",
+    "subtitle": "الدار البيضاء، 1934 — مراكش، 2014",
+    "body": "استبدل هذا النص: النص المخصص للفنان باللغة العربية.\n\nيمكنك تضمين السيرة الذاتية والمسيرة الفنية والمؤثرات والمواضيع.\n\nفقرة ثالثة."
+  }
+}

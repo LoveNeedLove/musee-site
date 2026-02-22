@@ -1,0 +1,53 @@
+{
+  "type": "cartel",
+  "chapter": "ch3",
+  "slug": "gharbaoui-composition",
+  "image": "images/ch3/GHARBAOUI-8487.jpg",
+  "fr": {
+    "artist": "Jilali Gharbaoui (1930 – 1971)",
+    "title_work": "Composition",
+    "date": "1959",
+    "medium": "Huile sur toile",
+    "dimensions": "65 × 90 cm",
+    "collection": "N° inv 8487",
+    "extended_text": "<p>À la fin des années cinquante, Jilali Gharbaoui développe une peinture abstraite qui place le geste au cœur de son langage artistique. Elle se caractérise par l'abandon de la forme figurative et la recherche d'un nouvel espace pouvant passer par la présence plus ou moins affirmée d'une structure géométrique, ou d'entrelacements rythmiques. Sa peinture révèle une certaine qualité d'écriture automatique, exécutée sous la pression de l'expression immédiate de son émotion.</p><p>Ce langage introspectif s'exerce à travers la couleur, le rythme et surtout la gestualité. Les œuvres de cette période mettent délibérément en évidence le mouvement du pinceau lui-même sur les différents supports dont il fait usage : toile, papier et bois. Les coups de pinceau dynamiques modulent la surface en creusant des textures dans les couches épaisses de peinture. Ils mettent en lumière autant l'acte physique de peindre que les jeux des couleurs et des lignes, ainsi que la matérialité de la peinture elle-même.</p>"
+  },
+  "en": {
+    "artist": "Jilali Gharbaoui (1930 – 1971)",
+    "title_work": "Composition",
+    "date": "1959",
+    "medium": "Oil on canvas",
+    "dimensions": "65 × 90 cm",
+    "collection": "N° inv 8487",
+    "extended_text": "<p>At the end of the 1950s, Jilali Gharbaoui developed an abstract style of painting that placed gesture at the heart of his artistic language. It was characterised by the abandonment of figurative form and the search for a new space that could be achieved through the more or less assertive presence of a geometric structure or rhythmic weave. His painting reveals a certain quality of automatic writing, executed under the pressure of an immediate expression of his emotion.</p><p>This introspective language is expressed through colour, rhythm and, above all, gesture. The works from this period deliberately emphasise the movement of the brush itself on the various media he uses: canvas, paper, and wood. Dynamic brushstrokes modulate the surface, carving textures into the thick layers of paint. They highlight both the physical act of painting and the interplay of colours and lines, as well as the materiality of the paint itself.</p>"
+  },
+  "ar": {
+    "artist": "الجيلالي الغرباوي (1930 – 1971)",
+    "title_work": "تركيب",
+    "date": "1959",
+    "medium": "صباغة زيتية على قماش",
+    "dimensions": "65 × 90 cm",
+    "collection": "N° inv 8487",
+    "extended_text": "<p>في أواخر خمسينيات القرن الماضي، طوّر الجيلالي الغرباوي أسلوبًا تجريديًا في الرسم، يضع الحركة في صميم لغته الفنية. تميّز هذا الأسلوب بالتخلي عن الشكل التصويري والبحث عن فضاء جديد، يُجسّده حضورٌ هندسيٌّ حازمٌ إلى حدٍّ ما، أو تداخلاتٌ إيقاعية. تكشف لوحاته عن سمةٍ من الكتابة التلقائية، التي يُنجزها تحت ضغط التعبير المباشر عن مشاعره.</p><p>يُمارَس هذا التعبير التأملي من خلال اللون والإيقاع، وخاصةً حركات الفنان خلال الأداء. تُبرز أعمال هذه الفترة عمدًا حركة الفرشاة نفسها على مختلف الدعائم التي يستخدمها: القماش والورق والخشب. وتعدل الضربات الديناميكية للفرشاة السطح عن طريق حفر نسيج في طبقات الطلاء السميكة. كما تُبرز ضربات الفرشاة هاته العملَ المادي للرسم، وتفاعل الألوان والخطوط، بالإضافة إلى مادية الطلاء نفسه.</p>"
+  },
+  "related_pages": [
+    {
+      "type": "texte-salle",
+      "slug": null,
+      "label": {
+        "fr": "Texte de salle",
+        "en": "Room text",
+        "ar": "نص القاعة"
+      }
+    },
+    {
+      "type": "focus",
+      "slug": "gharbaoui-cherkaoui",
+      "label": {
+        "fr": "Focus — Gharbaoui et Cherkaoui",
+        "en": "Focus — Gharbaoui and Cherkaoui",
+        "ar": "تركيز — الغرباوي والشرقاوي"
+      }
+    }
+  ]
+}

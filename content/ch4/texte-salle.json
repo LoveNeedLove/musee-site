@@ -1,0 +1,21 @@
+{
+  "type": "texte-salle",
+  "chapter": "ch4",
+  "chapter_label": {
+    "fr": "Chapitre 4",
+    "en": "Chapter 4",
+    "ar": "الفصل الرابع"
+  },
+  "fr": {
+    "title": "La modernité marocaine",
+    "body": "À remplacer : copiez ici le texte de salle en français.\n\nDeuxième paragraphe."
+  },
+  "en": {
+    "title": "Moroccan Modernity",
+    "body": "Replace this text: paste the room text in English here.\n\nSecond paragraph."
+  },
+  "ar": {
+    "title": "الحداثة المغربية",
+    "body": "استبدل هذا النص: الصق نص القاعة باللغة العربية هنا.\n\nفقرة ثانية."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "type": "texte-salle",
+  "chapter": "ch2",
+  "chapter_label": {
+    "fr": "Chapitre 2",
+    "en": "Chapter 2",
+    "ar": "الفصل الثاني"
+  },
+  "fr": {
+    "title": "La rescénarisation en réponse",
+    "body": "Au début du XXe siècle, la pratique de la peinture de chevalet prend de l'ampleur au Maroc, avec la venue de peintres occidentaux. Cette pratique coexiste avec des traditions picturales locales bien ancrées, comme la peinture miniaturiste d'origine turco-musulmane et la peinture murale intégrée à l'architecture. Les peintres marocains adoptent cette nouvelle technique de façon consciente et délibérée.\n\nSouvent, cette assimilation se fait grâce à des rencontres informelles avec les peintres occidentaux, en dehors des cadres artistiques officiels. Pour certains, la vocation artistique se développe grâce au milieu social et familial. Qu'ils soient autodidactes ou formés de manière académique, ces artistes marocains font de la peinture une activité individuelle. Cette évolution reflète ainsi une nouvelle vision de l'artiste marocain, qui devient un créateur indépendant, capable d'assimiler et de réinventer différentes formes et expressions picturales.\n\nSi certains peintres marocains cherchent à s'éloigner des thèmes et des styles apportés par les artistes du protectorat, d'autres s'inscrivent, parfois de manière consciente, dans leur continuité. Entre scènes pittoresques et descriptions plus ou moins réalistes, tous contribuent à façonner une image picturale du Maroc, cherchant souvent à dépeindre la vie locale à travers leurs œuvres."
+  },
+  "en": {
+    "title": "Rewriting the Script",
+    "body": "In the early 20th century, the practice of easel painting gained momentum in Morocco with the arrival of Western painters. This practice coexisted with well-established local pictorial traditions, such as miniaturist painting of Turkish-Muslim origin and mural painting integrated into architecture. Moroccan painters adopted this new technique consciously and deliberately.\n\nThis assimilation often took place through informal encounters with Western painters, outside of official artistic circles. For some, their artistic vocation developed thanks to their social and family environment. Whether self-taught or academically trained, these Moroccan artists made painting an individual activity. This evolution reflected a new vision of the Moroccan artist, who had now become an independent creator, capable of assimilating and reinventing different pictorial forms and expressions.\n\nWhile some Moroccan painters sought to distance themselves from the themes and styles brought by artists under the protectorate, others—sometimes consciously—followed in their footsteps. Between picturesque scenes and more or less realistic descriptions, they all contributed to shaping a pictorial image of Morocco, often seeking to depict local life through their works."
+  },
+  "ar": {
+    "title": "إعادة بناء السرد كَرَدِّ فِعل",
+    "body": "في مطلع القرن العشرين، انتشرت ممارسة الرسم على الحامل في المغرب مع قدوم الرسامين الغربيين. وتعايشت هذه الممارسة مع التقاليد الفنية المحلية الراسخة، مثل الرسم المصغر ذي الأصول التركية الإسلامية والرسم الجداري المدمج في الفن المعماري. وتَبَنَّى الرسامون المغاربة هذه التقنية الجديدة بوعي وإرادة.\n\nوغالبًا ما تم هذا الاستيعاب من خلال لقاءات غير رسمية مع الرسامين الغربيين، خارج الأطر الفنية الرسمية. بالنسبة للبعض، تطورت الموهبة الفنية بفضل البيئة الاجتماعية والعائلية. سواء كانوا عصاميين أو أكاديميين، فإن هؤلاء الفنانين المغاربة جعلوا من الرسم نشاطًا فرديًا. عَكَسَ هذا التطور رؤية جديدة للفنان المغربي، الذي أصبح مبدعًا مستقلًا، قادرًا على استيعاب وإعادة ابتكار أشكال وتعبيرات فنية مختلفة.\n\nبينما سعى بعض الرسامين المغاربة إلى الابتعاد عن المواضيع والأساليب التي جلبها فنانو فترة الحماية، انخرط آخرون، على عكس ذلك، أحيانًا بشكل واعٍ، في اتباعها. بين المشاهد الخلابة والوصف الواقعي إلى حد ما، ساهم الجميع في تشكيل صورة تمثيلية للمغرب، ساعين في الغالب إلى تجسيد الحياة المحلية من خلال أعمالهم."
+  },
+  "related_pages": [
+    {
+      "type": "pour-aller-plus-loin",
+      "slug": null,
+      "label": {
+        "fr": "Pour aller plus loin",
+        "en": "Further reading",
+        "ar": "لمعرفة المزيد"
+      }
+    },
+    {
+      "type": "cartel",
+      "slug": "ben-ali-rbati-cafe-medina",
+      "label": {
+        "fr": "Ben Ali R'bati — Café dans la médina",
+        "en": "Ben Ali R'bati — Café in the Tangier medina",
+        "ar": "بن علي الرباطي — مقهى في المدينة العتيقة"
+      }
+    },
+    {
+      "type": "focus",
+      "slug": "ben-ali-rbati",
+      "label": {
+        "fr": "Focus — Mohammed Ben Ali R'bati",
+        "en": "Focus — Mohammed Ben Ali R'bati",
+        "ar": "تركيز — محمد بن علي الرباطي"
+      }
+    }
+  ]
+}

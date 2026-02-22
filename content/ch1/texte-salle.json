@@ -1,0 +1,41 @@
+{
+  "type": "texte-salle",
+  "chapter": "ch1",
+  "chapter_label": {
+    "fr": "Chapitre 1",
+    "en": "Chapter 1",
+    "ar": "الفصل الأول"
+  },
+  "fr": {
+    "title": "Peintures d'imagination et d'observation",
+    "body": "Les peintres occidentaux ayant séjourné ou vécu au Maroc pendant la période du protectorat (1912 – 1956) ont exprimé leurs visions personnelles et leurs idéaux artistiques sur leurs toiles. Leurs œuvres témoignent de leur admiration pour la beauté des paysages, l'architecture et le patrimoine marocains. Elles offrent une représentation picturale du Maroc qui combine un attrait pour l'exotisme et le pittoresque, tout en répondant aux exigences de réalisme de l'époque.\n\nCertaines œuvres, notamment les paysages et les portraits traités de manière stéréotypée, s'inscrivent dans la continuité des traditions des peintres voyageurs du siècle précédent, mais les artistes les interprètent avec davantage de sobriété et de manière plus abondante. D'autres tableaux explorent des thèmes spécifiques, comme la représentation des femmes marocaines, rurales ou citadines. Les peintres s'intéressent également à des sujets variés : les populations amazighes, les fêtes et les cérémonies collectives, les monuments historiques, ainsi que les paysages du Sud.\n\nParmi les différents genres picturaux, la scène de genre occupe une place prépondérante car elle vise à dépeindre avec vraisemblance la vie quotidienne marocaine et à en traduire la simplicité perçue. Ces œuvres reflètent des visions du Maroc, qu'elles soient individuelles ou collectives et oscillent entre une recherche purement esthétique et une prise de position idéologique de la part des artistes."
+  },
+  "en": {
+    "title": "Imaginative and Observational Painting",
+    "body": "Western painters who stayed or lived in Morocco during the protectorate period (1912 – 1956) expressed their personal visions and artistic ideals in their paintings. These works bear witness to the artists' admiration for the beauty of Moroccan landscapes, architecture, and heritage. They offer a pictorial representation of Morocco that combines the allure of the exotic and picturesque, while meeting the era's demands for realism.\n\nSome of the works—stereotyped landscapes and portraits in particular—continue the traditions of the travelling painters of the previous century, but here the artists interpret them with greater restraint and abundance. Other paintings explore specific themes, such as the representation of Moroccan women in rural or urban settings. Painters also showed interest in a variety of subjects: Amazigh communities, festivals and collective ceremonies, historical monuments, and the landscapes of the South.\n\nAmong various pictorial styles, genre paintings occupy a prominent place, as they aim to depict everyday Moroccan life with verisimilitude, conveying its perceived simplicity. These works reflect visions of Morocco, whether individual or collective, and oscillate between a purely aesthetic quest and some ideological stance on the part of their creators."
+  },
+  "ar": {
+    "title": "لوحات نابعة من الخيال والملاحظة",
+    "body": "أعرب الرسامون الغربيون الذين أقاموا أو عاشوا في المغرب خلال فترة الحماية (1912-1956) عن رؤاهم الشخصية وقيمهم الفنية على لوحاتهم. وتشهد أعمالهم على إعجابهم بجمال المناظر الطبيعية والعمارة والتراث المغربي. تقدم تلك الأعمال صورة تمثيلية للمغرب تجمع بين الجاذبية التي أحسها هؤلاء الفنانون الغربيون تجاه غرابة المغرب بالنسبة لثقافتهم، وطابعه الخلاب، مع تلبية متطلبات عكس الواقع في تلك الحقبة.\n\nبعض الأعمال الفنية، ولا سيما المناظر الطبيعية والبورتريهات التي تعالَج بشكل نمطي، تندرج في استمرارية تقاليد الرسامين الرحالة في القرن السابق، لكن الفنانين يفسرونها بمزيد من الرصانة وبطريقة أكثر وفرة. تستكشف لوحات أخرى مواضيع محددة، مثل تمثيل النساء المغربيات، القرويات أو الحضريات. كما يهتم الرسامون بمواضيع متنوعة: السكان الأمازيغ، والأعياد والاحتفالات الجماعية، والمعالم التاريخية، وكذلك المناظر الطبيعية في الجنوب.\n\nمن بين الأنواع الفنية المختلفة، تحتل مشاهد الحياة اليومية مكانة بارزة لأنها تهدف إلى تمثيل الحياة اليومية المغربية بشكل واقعي وترجمة بساطتها. تعكس هذه الأعمال الفنية رؤى للمغرب، سواء كانت فردية أو جماعية، وتتأرجح بين البحث الجمالي البحت واتخاذ موقف إيديولوجي من قبل الفنانين."
+  },
+  "related_pages": [
+    {
+      "type": "pour-aller-plus-loin",
+      "slug": null,
+      "label": {
+        "fr": "Pour aller plus loin",
+        "en": "Further reading",
+        "ar": "لمعرفة المزيد"
+      }
+    },
+    {
+      "type": "cartel",
+      "slug": "edy-legrand-danseuses",
+      "label": {
+        "fr": "Edy Legrand — Les danseuses",
+        "en": "Edy Legrand — The Dancers",
+        "ar": "إدي ليغران — الراقصات"
+      }
+    }
+  ]
+}

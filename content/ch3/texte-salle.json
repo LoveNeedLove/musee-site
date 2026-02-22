@@ -1,0 +1,59 @@
+{
+  "type": "texte-salle",
+  "chapter": "ch3",
+  "chapter_label": {
+    "fr": "Chapitre 3",
+    "en": "Chapter 3",
+    "ar": "الفصل الثالث"
+  },
+  "fr": {
+    "title": "Culture internationale des arts : liberté, mobilité et abstractions",
+    "body": "Avec l'émergence des premiers peintres individuels, l'autonomie croissante des artistes marocains est renforcée par leurs voyages en Europe et en Amérique, mais aussi par la circulation de leurs œuvres. Cette nouvelle liberté leur permet de sortir du cadre local ou national pour accéder aux circuits artistiques internationaux. Cette mobilité repose souvent sur des initiatives personnelles, des contacts à l'étranger ou l'attraction exercée par des centres artistiques majeurs de leur époque : Paris, New-York, Londres, Madrid et Varsovie. Ces grandes villes, cosmopolites et dynamiques, offrent un sentiment d'appartenance à une communauté artistique internationale.\n\nCette quête de liberté et de mobilité se traduit également par de nouvelles façons d'apprendre, de produire et d'exposer des œuvres. Ces dernières trouvent leur place dans des institutions reconnues puis sur le marché de l'art. Mohamed Hamidi, Amine Demnati, Jilali Gharbaoui et Ahmed Cherkaoui incarnent cette dynamique. Ils s'inscrivent dans le cadre des relations nouvellement nouées entre les artistes marocains et l'École nationale supérieure des Beaux-Arts de Paris, à travers leurs premières expérimentations dans le domaine de la peinture non figurative. Leurs démarches enrichissent ainsi le récit des abstractions marocaines, qui connaîtront de nouvelles expressions dans les décennies suivantes."
+  },
+  "en": {
+    "title": "International Arts Culture: Freedom, Mobility, and Abstraction",
+    "body": "With the emergence of the first individual painters, the growing autonomy of Moroccan artists was reinforced not only by their travels to Europe and America, but also by the circulation of their works. This new freedom allowed them to break out of the local or national context and gain access to international art circles. This mobility was often based on personal initiative, contacts abroad, or the attraction of the major artistic centres of the time: Paris, New York, London, Madrid, and Warsaw. These large, cosmopolitan, and dynamic cities offered a sense of belonging to an international artistic community.\n\nThis quest for freedom and mobility is also reflected in new ways of learning, producing, and exhibiting art. These works found their way into recognised institutions and then onto the art market. Mohamed Hamidi, Amine Demnati, Jilali Gharbaoui, and Ahmed Cherkaoui embody this dynamic. They were part of the newly-established relationships between Moroccan artists and the École nationale supérieure des Beaux-Arts in Paris, through their first experiments in the field of non-figurative painting. Their approaches thus enrich the narrative of Moroccan abstraction, which would find new expressions in the decades to come."
+  },
+  "ar": {
+    "title": "الثقافة الفنية الدولية: حرية، رحلات وتجريد",
+    "body": "مع ظهور أوائل الرسامين الأفراد، تعززت استقلالية الفنانين المغاربة المتنامية بفضل أسفارهم إلى أوروبا وأمريكا، وتداول أعمالهم. أتاحت لهم هذه الحرية الجديدة تجاوز الإطار المحلي أو الوطني لولوج دوائر فنية دولية. غالبًا ما اعتمد هذا التنقل على مبادرات شخصية، أو اتصالات خارجية، أو جاذبية المراكز الفنية الكبرى في عصرهم: باريس، نيويورك، لندن، مدريد، وارسو. وفرت هذه المدن الكبيرة، العالمية والديناميكية، شعورًا بالانتماء إلى مجتمع فني دولي.\n\nوأدى هذا السعي نحو الحرية والتنقل أيضًا إلى أساليب جديدة للتعلم والإنتاج وعرض الأعمال الفنية. وجدت هذه الأعمال مكانتها في مؤسسات مرموقة، ثم في سوق الفن. يجسد محمد حميدي، وأمين دمناتي، والجيلالي الغرباوي، وأحمد الشرقاوي هذه الديناميكية. وهم جزء من العلاقة الناشئة في تلك الفترة، بين الفنانين المغاربة والمدرسة الوطنية العليا للفنون الجميلة في باريس، من خلال تجاربهم الأولى في مجال الرسم غير التصويري. وساهمت هذه المقاربات في إثراء السرد التجريدي المغربي، الذي شاهد تعبيرات جديدة في العقود الموالية."
+  },
+  "related_pages": [
+    {
+      "type": "pour-aller-plus-loin",
+      "slug": null,
+      "label": {
+        "fr": "Pour aller plus loin",
+        "en": "Further reading",
+        "ar": "لمعرفة المزيد"
+      }
+    },
+    {
+      "type": "cartel",
+      "slug": "cherkaoui-sans-titre",
+      "label": {
+        "fr": "Ahmed Cherkaoui — Sans titre",
+        "en": "Ahmed Cherkaoui — Untitled",
+        "ar": "أحمد الشرقاوي — بدون عنوان"
+      }
+    },
+    {
+      "type": "cartel",
+      "slug": "gharbaoui-composition",
+      "label": {
+        "fr": "Jilali Gharbaoui — Composition",
+        "en": "Jilali Gharbaoui — Composition",
+        "ar": "الجيلالي الغرباوي — تركيب"
+      }
+    },
+    {
+      "type": "focus",
+      "slug": "gharbaoui-cherkaoui",
+      "label": {
+        "fr": "Focus — Gharbaoui et Cherkaoui",
+        "en": "Focus — Gharbaoui and Cherkaoui",
+        "ar": "تركيز — الغرباوي والشرقاوي"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "type": "cartel",
+  "chapter": "ch3",
+  "slug": "cherkaoui-sans-titre",
+  "image": "images/ch3/CHERKAOUI-Ahmed---8482.jpg",
+  "fr": {
+    "artist": "Ahmed Cherkaoui (1934 – 1967)",
+    "title_work": "Sans titre",
+    "date": "1962",
+    "medium": "Gouache sur papier",
+    "dimensions": "24 × 32 cm",
+    "collection": "N° inv 8482",
+    "extended_text": "<p>Tout au long de sa carrière, Ahmed Cherkaoui se dédie à la production de dessins, aquarelles et gouaches qui fait évoluer ses recherches sur le signe et le geste calligraphié. En 1961, Cherkaoui se confronte aux recherches graphiques les plus novatrices de la scène artistique polonaise. Il réalise l'importance du signe dans son travail et engage une recherche sur les tatouages amazigh et les objets de la culture matérielle marocaine.</p><p>Dès lors, sa peinture oscille entre deux orientations : d'une part, un penchant pour le signe et l'écriture, marqué par un rapport aux contours et au tracé et, d'autre part, une disposition pour la peinture gestuelle. Cette tension devient une caractéristique de son travail du début des années soixante. Jusqu'en 1964-1965, ses œuvres donnent à voir les négociations entre le signe tracé et la forme peinte. L'originalité de son œuvre dans les années 1966-1967 est d'avoir su trouver une union entre ces deux sensibilités.</p>"
+  },
+  "en": {
+    "artist": "Ahmed Cherkaoui (1934 – 1967)",
+    "title_work": "Untitled",
+    "date": "1962",
+    "medium": "Gouache on paper",
+    "dimensions": "24 × 32 cm",
+    "collection": "N° inv 8482",
+    "extended_text": "<p>Throughout his career, Ahmed Cherkaoui devoted himself to the production of drawings, watercolours, and gouaches, developing his research into abstract signs and the calligraphic gesture. In 1961, Cherkaoui came face to face with the most innovative graphic research on the Polish art scene. He realised the importance of signs in his own work, and began researching Amazigh tattoos and objects from Moroccan material culture.</p><p>From then on, his painting oscillated between two directions: on the one hand, a penchant for signs and writing, marked by a relationship with contours and lines, and on the other, a disposition towards gestural painting. This tension became characteristic of his work in the early 1960s. Until 1964-1965, his works reveal negotiations between the traced sign and the painted form. The originality of his work in 1966-1967 lies in his ability to find a union between these two sensibilities.</p>"
+  },
+  "ar": {
+    "artist": "أحمد الشرقاوي (1934 – 1967)",
+    "title_work": "بدون عنوان",
+    "date": "1962",
+    "medium": "غواش على ورق",
+    "dimensions": "24 × 32 cm",
+    "collection": "N° inv 8482",
+    "extended_text": "<p>طوال مسيرته المهنية، تفرغ أحمد الشرقاوي لإنتاج رسومات ولوحات بالألوان المائية والغواش، مما طور بحثه حول الرمز وحركة الخط. في عام 1961، واجه الشرقاوي أكثر الأبحاث الرسومية ابتكارًا في المشهد الفني البولندي. أدرك أهمية الرمز في عمله وبدأ البحث حول الوشم الأمازيغي وعناصر الثقافة المادية المغربية.</p><p>منذ ذلك الحين، تأرجحت لوحاته بين اتجاهين: من ناحية، ولع بالرمز والخط، يتميز بعلاقته بالحدود والخطوط، ومن ناحية أخرى، ميل تجاه الرسم التعبيري. أصبح هذا التوتر سمة من عمله أوائل الستينيات. إلى حين عامي 1964 و1965، كشفت أعماله عن المفاوضات بين الرمز المخطوط والشكل المرسوم. تكمن ميزة عمله في عامي 1966 و1967 في إيجاد توافق بين هاتين الحساسيتين.</p>"
+  },
+  "related_pages": [
+    {
+      "type": "texte-salle",
+      "slug": null,
+      "label": {
+        "fr": "Texte de salle",
+        "en": "Room text",
+        "ar": "نص القاعة"
+      }
+    },
+    {
+      "type": "focus",
+      "slug": "gharbaoui-cherkaoui",
+      "label": {
+        "fr": "Focus — Gharbaoui et Cherkaoui",
+        "en": "Focus — Gharbaoui and Cherkaoui",
+        "ar": "تركيز — الغرباوي والشرقاوي"
+      }
+    }
+  ]
+}

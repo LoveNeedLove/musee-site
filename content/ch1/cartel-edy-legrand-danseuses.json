@@ -1,0 +1,38 @@
+{
+  "type": "cartel",
+  "chapter": "ch1",
+  "slug": "edy-legrand-danseuses",
+  "image": "images/ch1/EDY-LEGRAND---8654-2-.jpg",
+  "chapter_label": {
+    "fr": "Chapitre 1",
+    "en": "Chapter 1",
+    "ar": "الفصل الأول"
+  },
+  "fr": {
+    "artist": "Edy Legrand (1892 – 1970)",
+    "title_work": "Les danseuses",
+    "date": "Non daté",
+    "medium": "Huile sur toile",
+    "dimensions": "58 × 90 cm",
+    "collection": "N° inv 8654",
+    "extended_text": "Avec Les danseuses, Edy Legrand revisite un sujet déjà traité dans ses œuvres marocaines : les fêtes ahwach. Ahwach est une forme musicale de la culture amazighe qui désigne à la fois une musique et une danse collective originaires des villages du Sud marocain. La scène de danse est difficilement identifiable en raison du cadrage serré que propose le peintre sur la cérémonie. Ce que le peintre souhaite fixer, ce n'est pas tant l'apogée de l'événement que son hors-champ : le moment de préparation ou de repos des danseuses. L'atmosphère festive n'est certes pas absente de ce tableau, mais elle ne repose pas uniquement sur l'observation d'une scène de danse dépaysante, méconnue ou étrangère, mais passe également par la composition et le traitement des couleurs. Edy Legrand se démarque par conséquent de la vision picturale des populations maghrébines et africaines adoptée par la majorité des peintres du protectorat."
+  },
+  "en": {
+    "artist": "Edy Legrand (1892 – 1970)",
+    "title_work": "Les danseuses [The Dancers]",
+    "date": "Undated",
+    "medium": "Oil on canvas",
+    "dimensions": "58 × 90 cm",
+    "collection": "N° inv 8654",
+    "extended_text": "In Les danseuses [The Dancers], Edy Legrand revisits an already-familiar subject in his Moroccan works: the ahwach festivals. Ahwach is a musical form in Amazigh culture that refers both to music and to a collective dance, with origins in the Berber villages of southern Morocco. The dance scene is somewhat difficult to identify due to the painter's close framing of the ceremony. What the painter wished to capture was not so much the climax of the event as what lies beyond the frame: the moment of preparation or rest for the dancers. The festive atmosphere is certainly not absent from this painting, but it is not based solely on the observation of an exotic, unfamiliar, or foreign dance scene, but also on the composition and treatment of colours. Edy Legrand therefore stands apart from the pictorial vision of Maghreb and African populations adopted by the majority of painters under the protectorate."
+  },
+  "ar": {
+    "artist": "إدي ليغران (1892 – 1970)",
+    "title_work": "Les danseuses — الراقصات",
+    "date": "غير مؤرخ",
+    "medium": "صباغة زيتية على قماش",
+    "dimensions": "58 × 90 سم",
+    "collection": "N° inv 8654",
+    "extended_text": "مع لوحته Les danseuses (الراقصات)، يعود إدي ليغران إلى موضوع سبق أن تناوله في أعماله المغربية: احتفالات أحواش. أحواش هي شكل موسيقي من الثقافة الأمازيغية يشير إلى كل من الموسيقى والرقص الجماعي الذي نشأ في القرى جنوب المغرب. يصعب تحديد مشهد الرقص بسبب الإطار الضيق الذي يضعه الرسام على الحفل. ما يريد الفنان أن يثبته ليس ذروة الحدث بقدر ما هو خارج الإطار: لحظة الاستعداد أو لحظة راحة الراقصات. لا تخلو اللوحة من الأجواء الاحتفالية، لكنها لا تعتمد فقط على مشهد رقص مختلف أو مجهول أو أجنبي، بل وأيضًا على التكوين ومعالجة الألوان. وبالتالي، يختلف إدي ليغران عن الرؤية التمثيلية للمغاربة والأفارقة التي اعتمدها معظم رسامي فترة الحماية."
+  }
+}

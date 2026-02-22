@@ -1,0 +1,41 @@
+{
+  "type": "cartel",
+  "chapter": "ch4",
+  "slug": "melehi",
+  "image": "images/ch4/Melehi.jpg",
+  "chapter_label": {
+    "fr": "Chapitre 4",
+    "en": "Chapter 4",
+    "ar": "الفصل الرابع"
+  },
+  "fr": {
+    "artist": "Mohamed Melehi",
+    "title_work": "À remplacer : Titre de l'œuvre",
+    "date": "19XX",
+    "medium": "À remplacer : technique",
+    "dimensions": "À remplacer : X × Y cm",
+    "collection": "À remplacer : collection",
+    "cartel_text": "À remplacer : notice de cartel.",
+    "extended_text": "À remplacer : informations complémentaires."
+  },
+  "en": {
+    "artist": "Mohamed Melehi",
+    "title_work": "Replace: Title of the artwork",
+    "date": "19XX",
+    "medium": "Replace: medium",
+    "dimensions": "Replace: X × Y cm",
+    "collection": "Replace: collection",
+    "cartel_text": "Replace: label text.",
+    "extended_text": "Replace: additional information."
+  },
+  "ar": {
+    "artist": "محمد المليحي",
+    "title_work": "استبدل: عنوان العمل الفني",
+    "date": "19XX",
+    "medium": "استبدل: التقنية",
+    "dimensions": "استبدل: X × Y سم",
+    "collection": "استبدل: المجموعة",
+    "cartel_text": "استبدل: نص البطاقة التعريفية.",
+    "extended_text": "استبدل: معلومات إضافية."
+  }
+}

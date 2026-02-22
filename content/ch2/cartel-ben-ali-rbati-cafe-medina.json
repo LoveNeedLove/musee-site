@@ -1,0 +1,38 @@
+{
+  "type": "cartel",
+  "chapter": "ch2",
+  "slug": "ben-ali-rbati-cafe-medina",
+  "image": "images/ch2/BEN-ALI-RBATI---8455.jpg",
+  "chapter_label": {
+    "fr": "Chapitre 2",
+    "en": "Chapter 2",
+    "ar": "الفصل الثاني"
+  },
+  "fr": {
+    "artist": "Mohamed Ben Ali R'bati (1861 – 1939)",
+    "title_work": "Café dans la médina de Tanger",
+    "date": "Non daté",
+    "medium": "Aquarelle sur papier",
+    "dimensions": "45 × 61 cm",
+    "collection": "N° inv 8455",
+    "extended_text": "Dans Café dans la médina de Tanger, R'bati associe une scène de rue à une vue de la ville, mélangeant différentes techniques et traditions artistiques : la peinture de chevalet et l'enluminure, qui constitue son premier art. Le moment des retrouvailles des hommes au café devient le prétexte pour peindre l'architecture, valorisée par une composition symétrique et des proportions harmonieuses, notamment à travers l'équilibre des motifs. Le détail des arcades en plâtre sculpté, caractéristique du patrimoine décoratif arabo-andalou, accentue cette mise en lumière. L'œuvre reflète l'intérêt de R'bati pour l'architecture marocaine, qui l'inspire pour peindre des paysages urbains où se mêlent décoration et narration."
+  },
+  "en": {
+    "artist": "Mohamed Ben Ali R'bati (1861 – 1939)",
+    "title_work": "Café dans la médina de Tanger [Café in the Tangier medina]",
+    "date": "Undated",
+    "medium": "Watercolour on paper",
+    "dimensions": "45 × 61 cm",
+    "collection": "N° inv 8455",
+    "extended_text": "In Café dans la médina de Tanger [Café in the Tangier medina], R'bati combines a street scene with a view of the city, mixing the different techniques and artistic traditions of easel painting and illumination, which was his primary art form. The moment when men meet up at the café forms a pretext for painting the architecture, enhanced by a symmetrical composition and harmonious elements, particularly through the balance of the patterns. Details of the sculpted plaster arches—characteristic of Arab-Andalusian decorative heritage—accentuate this emphasis. The work reflects R'bati's interest in Moroccan architecture, which inspires him to paint urban landscapes that combine ornamentation and narrative."
+  },
+  "ar": {
+    "artist": "محمد بن علي الرباطي (1861 – 1939)",
+    "title_work": "Café dans la médina de Tanger — مقهى في المدينة العتيقة بطنجة",
+    "date": "غير مؤرخ",
+    "medium": "ألوان مائية على ورق",
+    "dimensions": "45 × 61 سم",
+    "collection": "N° inv 8455",
+    "extended_text": "في لوحة Café dans la médina de Tanger [مقهى في المدينة العتيقة بطنجة]، يجمع الرباطي بين مشهد من الشارع وإطلالة على المدينة، مازجًا بين تقنيات وتقاليد فنية مختلفة: الرسم على الحامل والزخرفة، الذي يشكل فنه الأول. تصبح لحظة لقاء الرجال في المقهى مبررًا لرسم الهندسة المعمارية، التي تبرز بفضل تكوين متناسق ونسب متناغمة، لا سيما من خلال توازن الزخارف. تفاصيل الأقواس الجبسية المنحوتة، التي تميز التراث الزخرفي العربي الأندلسي، تعكس في هذه اللوحة اهتمام الرباطي بالفن المعماري المغربي، الذي ألهمه لرسم مناظر حضرية تمزج بين الزخرفة والسرد."
+  }
+}
