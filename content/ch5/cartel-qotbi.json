@@ -1,0 +1,86 @@
+{
+  "type": "cartel",
+  "chapter": "ch5",
+  "slug": "qotbi",
+  "chapter_label": {
+    "fr": "Chapitre 5",
+    "en": "Chapter 5",
+    "ar": "الفصل الخامس"
+  },
+  "fr": {
+    "title": "Mehdi Qotbi",
+    "works": [
+      {
+        "image": "images/ch5/QOTBI-8541.jpg",
+        "artist": "Mehdi Qotbi (né en 1951)",
+        "title_work": "Symphonie",
+        "date": "1992",
+        "medium": "Peinture à l'huile au pinceau",
+        "dimensions": "165 × 260 cm",
+        "collection": "N° inv 8541"
+      },
+      {
+        "image": "images/ch5/Mehdi-Qotbi---21834.jpg",
+        "artist": "Mehdi Qotbi (né en 1951)",
+        "title_work": "Bonheur d'une musique printanière",
+        "date": "2023",
+        "medium": "Peinture à l'huile au pinceau",
+        "dimensions": "160 × 180 cm",
+        "collection": "N° inv 21834"
+      }
+    ],
+    "extended_text": "<p>La peinture de Mehdi Qotbi se développe au contact de la lettre arabe, qu'il explore pour ses qualités graphiques, symboliques et expressives. Elle repose autant sur le dessin et la ligne tracée au pinceau ou au crayon, que sur une dynamique visuelle, où les contrastes et les modulations de couleurs jouent un rôle clé. Fidèle à son approche basée sur la superposition et l'entrelacement des plans, Mehdi Qotbi construit ses œuvres en combinant deux éléments distincts. En arrière-plan, il utilise de larges plages colorées, tandis qu'au premier plan, à la surface du tableau, il trace un entrelacs de signes avec des lettres. Tendant vers un art de plus en plus musical, les compositions de Qotbi expriment une sensation des vibrations. Les signes, simples lignes et boucles de longueur variables, deviennent les supports visuels du rythme et de la dimension ornementale du monde.</p>"
+  },
+  "en": {
+    "title": "Mehdi Qotbi",
+    "works": [
+      {
+        "image": "images/ch5/QOTBI-8541.jpg",
+        "artist": "Mehdi Qotbi (born in 1951)",
+        "title_work": "Symphony",
+        "date": "1992",
+        "medium": "Oil on canvas, brushwork",
+        "dimensions": "165 × 260 cm",
+        "collection": "N° inv 8541"
+      },
+      {
+        "image": "images/ch5/Mehdi-Qotbi---21834.jpg",
+        "artist": "Mehdi Qotbi (born in 1951)",
+        "title_work": "The Joy of Spring Music",
+        "date": "2023",
+        "medium": "Oil on canvas, brushwork",
+        "dimensions": "160 × 180 cm",
+        "collection": "N° inv 21834"
+      }
+    ],
+    "extended_text": "<p>Mehdi Qotbi's painting has developed through his contact with Arabic script, which he explores for its graphic, symbolic, and expressive qualities. His work is based as much on drawing and lines—whether traced with a brush or pencil—as on a visual dynamic in which contrasts and colour modulations play a key role. True to his approach based on the superimposition and interweaving of planes, Mehdi Qotbi constructs his works by combining two distinct elements. In the background, he uses broad expanses of colour, while in the foreground, on the surface of the painting, he traces an interlacing pattern of signs made up of letters. Moving towards an art that is increasingly musical, Qotbi's compositions convey a sense of vibration. The signs—simple lines and loops of varying lengths—become visual interpretations of rhythm and the ornamental dimension of the world.</p>"
+  },
+  "ar": {
+    "title": "المهدي قطبي",
+    "works": [
+      {
+        "image": "images/ch5/QOTBI-8541.jpg",
+        "artist": "المهدي قطبي (مواليد 1951)",
+        "title_work": "سمفونية",
+        "date": "1992",
+        "medium": "صباغة زيتية بالفرشاة",
+        "dimensions": "165 × 260 cm",
+        "collection": "N° inv 8541"
+      },
+      {
+        "image": "images/ch5/Mehdi-Qotbi---21834.jpg",
+        "artist": "المهدي قطبي (مواليد 1951)",
+        "title_work": "سعادة موسيقى الربيع",
+        "date": "2023",
+        "medium": "صباغة زيتية بالفرشاة",
+        "dimensions": "160 × 180 cm",
+        "collection": "N° inv 21834"
+      }
+    ],
+    "extended_text": "<p>تتمحور أعمال المهدي قطبي الفنية حول الحرف العربي، الذي يستكشفه الفنان لخصائصه الجرافيكية والرمزية والتعبيرية. تعتمد على الرسم والخط المرسوم بالفرشاة أو بقلم الرصاص بقدر ما تعتمد على ديناميكية بصرية، حيث تلعب التباينات وتعديلات الألوان دورًا رئيسيًا. ووفاءً لنهجه القائم على تراكب وتشابك المستويات، يبني المهدي قطبي أعماله من خلال الجمع بين عنصرين مختلفين. في الخلفية، يستخدم مساحات واسعة ملونة، بينما في المقدمة، على سطح اللوحة، يرسم تشابكًا من العلامات بالحروف. يميل قطبي نحو فن موسيقي متزايد، حيث تعبر مؤلفاته عن إحساس بالاهتزازات. تصبح العلامات، وهي خطوط بسيطة وحلقات متفاوتة الطول، دعائم بصرية لإيقاع العالم وبُعده الزخرفي.</p>"
+  },
+  "related_pages": [
+    { "type": "texte-salle", "slug": null, "label": { "fr": "Texte de salle", "en": "Room text", "ar": "نص القاعة" } },
+    { "type": "pour-aller-plus-loin", "slug": null, "label": { "fr": "Pour aller plus loin", "en": "Further reading", "ar": "لمعرفة المزيد" } }
+  ]
+}

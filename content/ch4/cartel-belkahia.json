@@ -2,40 +2,95 @@
   "type": "cartel",
   "chapter": "ch4",
   "slug": "belkahia",
-  "image": "images/ch4/Belkahia.jpg",
   "chapter_label": {
     "fr": "Chapitre 4",
     "en": "Chapter 4",
     "ar": "الفصل الرابع"
   },
   "fr": {
-    "artist": "Farid Belkahia",
-    "title_work": "À remplacer : Titre de l'œuvre",
-    "date": "19XX",
-    "medium": "À remplacer : technique",
-    "dimensions": "À remplacer : X × Y cm",
-    "collection": "À remplacer : collection",
-    "cartel_text": "À remplacer : notice de cartel telle qu'elle figure dans le musée.",
-    "extended_text": "À remplacer : informations complémentaires non présentes dans le musée.\n\nDeuxième paragraphe avec approfondissement."
+    "title": "Farid Belkahia",
+    "works": [
+      {
+        "image": "images/ch4/BELKAHIA---8475.jpg",
+        "artist": "Farid Belkahia (1934 – 2014)",
+        "title_work": "Allah",
+        "date": "Années 1970",
+        "medium": "Cuivre martelé sur bois",
+        "dimensions": "155 × 170 cm",
+        "collection": "N° inv 8475"
+      },
+      {
+        "image": "images/ch4/BELKAHIA---8477.jpg",
+        "artist": "Farid Belkahia (1934 – 2014)",
+        "title_work": "Transe",
+        "medium": "Technique mixte sur peau",
+        "dimensions": "143 × 125 cm",
+        "collection": "N° inv 8477"
+      }
+    ],
+    "extended_text": "<p>À partir de 1963, Farid Belkahia se détourne de la peinture figurative expressionniste qui avait fait la renommée de son travail au tournant des années soixante. Ses cuivres de 1965 annoncent sa rupture avec la peinture de chevalet et le medium de la peinture à l'huile. Belkahia revendique dès lors la mise en avant de matériaux et techniques issus de l'artisanat marocain. Dès 1975, il développe un langage artistique singulier en travaillant des peaux de bélier teintes. Ces œuvres, modelées en reliefs biomorphiques, témoignent d'un savoir-faire artisanal où le geste de l'artiste se rapproche de celui de l'artisan. La surface et le support de l'œuvre ne font plus qu'un, brouillant les frontières entre peinture et sculpture. Il déploie ainsi dans l'espace une multitude de formes organiques abstraites qui ont donné lieu à des œuvres où les formes et les signes s'émancipent totalement du fond.</p>"
   },
   "en": {
-    "artist": "Farid Belkahia",
-    "title_work": "Replace: Title of the artwork",
-    "date": "19XX",
-    "medium": "Replace: medium",
-    "dimensions": "Replace: X × Y cm",
-    "collection": "Replace: collection",
-    "cartel_text": "Replace: label text as it appears in the museum.",
-    "extended_text": "Replace: additional information not present in the museum.\n\nSecond paragraph with further details."
+    "title": "Farid Belkahia",
+    "works": [
+      {
+        "image": "images/ch4/BELKAHIA---8475.jpg",
+        "artist": "Farid Belkahia (1934 – 2014)",
+        "title_work": "Allah",
+        "date": "1970s",
+        "medium": "Hammered copper on wood",
+        "dimensions": "155 × 170 cm",
+        "collection": "N° inv 8475"
+      },
+      {
+        "image": "images/ch4/BELKAHIA---8477.jpg",
+        "artist": "Farid Belkahia (1934 – 2014)",
+        "title_work": "Trance",
+        "medium": "Mixed media on sheepskin",
+        "dimensions": "143 × 125 cm",
+        "collection": "N° inv 8477"
+      }
+    ],
+    "extended_text": "<p>From 1963 onwards, Farid Belkahia turned away from the figurative expressionist painting that had brought him recognition in the early 1960s. His copper works from 1965 signalled a decisive break with easel painting and the medium of oil paint. From that point, Belkahia asserted the importance of materials and techniques rooted in Moroccan craftsmanship. By 1975, he had developed a singular artistic language through his use of dyed sheepskin. These works, modelled into biomorphic reliefs, demonstrate a craftsmanship in which the artist's gesture closely echoes that of the craftsman. The surface and medium of the work became inseparable, blurring the boundary between painting and sculpture. Within this expanded space, Belkahia deployed a multitude of abstract organic forms, producing works in which form and sign achieve complete autonomy from the background.</p>"
   },
   "ar": {
-    "artist": "فريد بلقاية",
-    "title_work": "استبدل: عنوان العمل الفني",
-    "date": "19XX",
-    "medium": "استبدل: التقنية",
-    "dimensions": "استبدل: X × Y سم",
-    "collection": "استبدل: المجموعة",
-    "cartel_text": "استبدل: نص البطاقة التعريفية كما يظهر في المتحف.",
-    "extended_text": "استبدل: معلومات إضافية غير موجودة في المتحف.\n\nفقرة ثانية مع مزيد من التفاصيل."
-  }
+    "title": "فريد بلكاهية",
+    "works": [
+      {
+        "image": "images/ch4/BELKAHIA---8475.jpg",
+        "artist": "فريد بلكاهية (1934 – 2014)",
+        "title_work": "الله",
+        "date": "السبعينيات",
+        "medium": "نحاس مطروق على خشب",
+        "dimensions": "155 × 170 cm",
+        "collection": "N° inv 8475"
+      },
+      {
+        "image": "images/ch4/BELKAHIA---8477.jpg",
+        "artist": "فريد بلكاهية (1934 – 2014)",
+        "title_work": "نشوة",
+        "medium": "تقنية مختلطة على جلد",
+        "dimensions": "143 × 125 cm",
+        "collection": "N° inv 8477"
+      }
+    ],
+    "extended_text": "<p>ابتداء من عام 1963، ابتعد فريد بلكاهية عن الرسم التعبيري التصويري الذي اشتهرت به أعماله في مطلع الستينيات. وشكلت أعماله النحاسية في عام 1965 إعلاناً عن انفصاله عن الرسم على الحامل واستعمال الألوان الزيتية. منذ ذلك الحين، طالب بلكاهية بتسليط الضوء على المواد والتقنيات المستمدة من الحرف اليدوية المغربية. وابتداء من عام 1975، طور لغة فنية فريدة من نوعها من خلال العمل على جلود الأكباش المصبوغة. تُظهر هذه الأعمال، المصممة بنقوش بيومورفية، براعة حرفية حيث تقترب حركات الفنان من حركات الحرفي. يصبح سطح العمل ودعامته واحدًا، مما يطمس الحدود بين الرسم والنحت. وهكذا ينشر في الفضاء العديد من الأشكال العضوية المجردة التي أدت إلى ظهور أعمال تنفصل فيها الأشكال والعلامات تمامًا عن خلفية اللوحة.</p>"
+  },
+  "related_pages": [
+    {
+      "type": "texte-salle",
+      "slug": null,
+      "label": { "fr": "Texte de salle", "en": "Room text", "ar": "نص القاعة" }
+    },
+    {
+      "type": "cartel",
+      "slug": "melehi",
+      "label": { "fr": "Mohamed Melehi", "en": "Mohamed Melehi", "ar": "محمد المليحي" }
+    },
+    {
+      "type": "cartel",
+      "slug": "chabaa",
+      "label": { "fr": "Mohammed Chabâa", "en": "Mohammed Chabâa", "ar": "محمد شبعة" }
+    }
+  ]
 }

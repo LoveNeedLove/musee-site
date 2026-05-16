@@ -2,40 +2,95 @@
   "type": "cartel",
   "chapter": "ch4",
   "slug": "melehi",
-  "image": "images/ch4/Melehi.jpg",
   "chapter_label": {
     "fr": "Chapitre 4",
     "en": "Chapter 4",
     "ar": "الفصل الرابع"
   },
   "fr": {
-    "artist": "Mohamed Melehi",
-    "title_work": "À remplacer : Titre de l'œuvre",
-    "date": "19XX",
-    "medium": "À remplacer : technique",
-    "dimensions": "À remplacer : X × Y cm",
-    "collection": "À remplacer : collection",
-    "cartel_text": "À remplacer : notice de cartel.",
-    "extended_text": "À remplacer : informations complémentaires."
+    "title": "Mohamed Melehi",
+    "works": [
+      {
+        "image": "images/ch4/MELEHI-8478.jpg",
+        "artist": "Mohamed Melehi (1936 – 2020)",
+        "title_work": "Composition I",
+        "medium": "Acrylique sur bois",
+        "dimensions": "109 × 99 cm",
+        "collection": "N° inv 8479"
+      },
+      {
+        "image": "images/ch4/MELEHI-15593.jpg",
+        "artist": "Mohamed Melehi (1936 – 2020)",
+        "title_work": "Composition III",
+        "date": "2000",
+        "medium": "Technique mixte",
+        "dimensions": "109 × 99 cm",
+        "collection": "N° inv 15593"
+      }
+    ],
+    "extended_text": "<p>Au début des années soixante, lors de son séjour à New York, Mohamed Melehi pose les bases fondamentales de son œuvre : des plans structurés, des aplats monochromes et l'utilisation de formes modulaires, à savoir le carré et la ligne sinusoïdale, qui prend la forme de l'onde, motif emblématique de son travail. À son retour au Maroc en 1964, son abstraction évolue au contact des traditions artistiques locales. Sa peinture intègre une approche symbolique et visionnaire où les motifs se transforment en éléments : terre, feu, air et eau. Une fois combinés, ces éléments créent des formes qui inspirent les œuvres réalisées au milieu des années soixante-dix et annoncent les exubérances formelles des années quatre-vingt et des décennies suivantes. Dans ses peintures, différents plans se superposent, traversés de formes ondulantes et parfois angulaires. Cette dynamique fragmente la perception de la surface et entraîne le regard vers le monde énergétique des ondes et des réverbérations géométriques emblématiques de l'œuvre de Melehi.</p>"
   },
   "en": {
-    "artist": "Mohamed Melehi",
-    "title_work": "Replace: Title of the artwork",
-    "date": "19XX",
-    "medium": "Replace: medium",
-    "dimensions": "Replace: X × Y cm",
-    "collection": "Replace: collection",
-    "cartel_text": "Replace: label text.",
-    "extended_text": "Replace: additional information."
+    "title": "Mohamed Melehi",
+    "works": [
+      {
+        "image": "images/ch4/MELEHI-8478.jpg",
+        "artist": "Mohamed Melehi (1936 – 2020)",
+        "title_work": "Composition I",
+        "medium": "Acrylic on wood",
+        "dimensions": "109 × 99 cm",
+        "collection": "N° inv 8479"
+      },
+      {
+        "image": "images/ch4/MELEHI-15593.jpg",
+        "artist": "Mohamed Melehi (1936 – 2020)",
+        "title_work": "Composition III",
+        "date": "2000",
+        "medium": "Mixed media",
+        "dimensions": "109 × 99 cm",
+        "collection": "N° inv 15593"
+      }
+    ],
+    "extended_text": "<p>In the early 1960s, during his stay in New York, Mohamed Melehi laid the foundations for his work: structured planes, monochromatic flat colour fields, and the use of modular shapes such as the square and the sine curve, which took the form of a wave, an emblematic motif in his work. Upon his return to Morocco in 1964, his abstraction evolved through contact with local artistic traditions. His painting incorporated a symbolic and visionary approach in which motifs are transformed into elements: earth, fire, air, and water. When combined, these elements created forms that inspired the works produced in the mid-1970s, and heralded the formal exuberance of the 1980s and the decades that followed. In his paintings, different planes overlap, traversed by undulating and sometimes angular shapes. This dynamic fragmented the perception of the surface, drawing the eye towards the energy of waves and geometric reverberations that are emblematic of Melehi's work.</p>"
   },
   "ar": {
-    "artist": "محمد المليحي",
-    "title_work": "استبدل: عنوان العمل الفني",
-    "date": "19XX",
-    "medium": "استبدل: التقنية",
-    "dimensions": "استبدل: X × Y سم",
-    "collection": "استبدل: المجموعة",
-    "cartel_text": "استبدل: نص البطاقة التعريفية.",
-    "extended_text": "استبدل: معلومات إضافية."
-  }
+    "title": "محمد المليحي",
+    "works": [
+      {
+        "image": "images/ch4/MELEHI-8478.jpg",
+        "artist": "محمد المليحي (1936 – 2020)",
+        "title_work": "تركيب 1",
+        "medium": "أكريليك على خشب",
+        "dimensions": "109 × 99 cm",
+        "collection": "N° inv 8479"
+      },
+      {
+        "image": "images/ch4/MELEHI-15593.jpg",
+        "artist": "محمد المليحي (1936 – 2020)",
+        "title_work": "تركيب III",
+        "date": "2000",
+        "medium": "تقنية مختلطة",
+        "dimensions": "109 × 99 cm",
+        "collection": "N° inv 15593"
+      }
+    ],
+    "extended_text": "<p>في أوائل ستينيات القرن الماضي، أثناء إقامته في نيويورك، وضع محمد المليحي الأسس الرئيسية لأعماله: تصاميم منظمة، ومسطحات أحادية اللون، واستخدام أشكال معيارية، وهي المربع والخط الجيبي الذي يتخذ شكل الموجة، وهو الرمز المميز لأعماله. وعند عودته إلى المغرب عام 1964، تطور أسلوبه التجريدي من خلال التواصل مع التقاليد الفنية المحلية. وتتضمن لوحاته نهجًا رمزيًا ورؤيويًا حيث تتحول الزخارف إلى عناصر: الأرض، والنار، والهواء والماء. وبمجرد دمج هذه العناصر، تخلق أشكالًا تلهم الأعمال المنتجة في منتصف السبعينيات وتبشر بالحيوية الشكلية في الثمانينيات والعقود التالية. في لوحاته، تتراكب مستويات مختلفة، تتقاطع معها أشكال متموجة وأحيانًا ذات زوايا. هذه الديناميكية تشتت إدراك السطح وتجذب العين نحو عالم الأمواج المليء بالطاقة والانعكاسات الهندسية النشطة التي تميز أعمال المليحي.</p>"
+  },
+  "related_pages": [
+    {
+      "type": "texte-salle",
+      "slug": null,
+      "label": { "fr": "Texte de salle", "en": "Room text", "ar": "نص القاعة" }
+    },
+    {
+      "type": "cartel",
+      "slug": "belkahia",
+      "label": { "fr": "Farid Belkahia", "en": "Farid Belkahia", "ar": "فريد بلكاهية" }
+    },
+    {
+      "type": "cartel",
+      "slug": "chabaa",
+      "label": { "fr": "Mohammed Chabâa", "en": "Mohammed Chabâa", "ar": "محمد شبعة" }
+    }
+  ]
 }

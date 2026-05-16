@@ -1,0 +1,26 @@
+{
+  "type": "texte-salle",
+  "chapter": "ch9",
+  "chapter_label": {
+    "fr": "Chapitre 9",
+    "en": "Chapter 9",
+    "ar": "الفصل 9"
+  },
+  "fr": {
+    "title": "De la peinture à l'objet-tableau",
+    "body": "<p>En même temps que la peinture explore ses propres moyens pour renouveler la réflexion sur le médium et l'acte de peindre, elle s'ouvre à des éléments extérieurs à son champ spécifique. Des objets concrets, détournés de leur usage initial et de leur contexte d'origine, sont intégrés à l'œuvre. Avec ou sans fonction décorative, ces objets amènent à s'interroger sur leurs potentialités artistiques et sur leur place dans la vie quotidienne. Ce qui unit ces approches est une remise en cause des moyens traditionnels de la peinture. Le tableau ne se matérialise plus sous une forme traditionnelle, c'est-à-dire une représentation. Par la présence directe de l'objet, il devient un espace de présentation. Divers éléments y sont intégrés et transformés en matière artistique. La quête de ressemblance avec la nature ainsi que la simulation de la réalité par l'image sont remises en cause, de même que l'acte de peindre.</p><p>La peinture se présente comme un ensemble déconstruit et le tableau est souvent réduit à sa structure essentielle : le cadre et le support deviennent des espaces en trois dimensions, proches de la sculpture et de l'installation. Ce processus de transformation de l'acte de peindre – voire son renoncement – soulève de nouvelles questions sur l'histoire et les traditions de la peinture. Il interroge le lien entre la forme et le contenu, entre l'abstraction et la réalité. En intégrant des fragments du monde matériel, ces œuvres réintroduisent une dimension concrète et renouvellent le rapport entre la peinture et le réel.</p>"
+  },
+  "en": {
+    "title": "From Painting to Object-Painting",
+    "body": "<p>While painting continues to explore its own means of expression—renewing reflection on both the medium and the act of painting—it opens up to elements outside its own specific field. Concrete objects, diverted from their original use and context, are incorporated into the work. Whether or not they retain a decorative function, these objects invite us to question their artistic potential and their place within everyday life. What unites these approaches is a shared challenge to the traditional means of painting. The painting no longer assumes the form of conventional representation. Through the direct presence of the object, it becomes a space for presentation. Various elements are integrated and transformed into artistic material. The quest to resemble nature and the simulation of reality through images are called into question, as is the act of painting.</p><p>Painting is presented as a deconstructed whole, and the picture is often reduced to its essential structure: the frame and medium become three-dimensional spaces, akin to sculpture and installation. This process of transformation—or total abandonment—of the act of painting raises new questions about its history and traditions, probing the relationship between form and content, between abstraction and reality. By integrating fragments of the material world, these works reintroduce a tangible dimension and renew the dialogue between painting and the real world.</p>"
+  },
+  "ar": {
+    "title": "من الرسم إلى اللوحة-الشيء",
+    "body": "<p>بينما يستكشف الرسمُ وسائله الخاصة لتجديد تأمله في الوسيط وفعل الرسم، ينفتح في نفس الوقت على عناصر خارجة عن مجاله المحدد. تُدمَج في العمل الفني أشياء ملموسة، منزوعة من استعمالها الأصلي وسياقها الأول. وسواءٌ أكانت تلك الأشياء ذات وظيفة زخرفية أم لا، فهي تدفع إلى التساؤل حول إمكاناتها الفنية ومكانتها في الحياة اليومية. وما يجمع هذه المقاربات هو التشكيك في وسائل الرسم التقليدية.</p><p>لم تعد اللوحة تتجسد في شكلها التقليدي، أي في صورة تمثيلية. فبفضل الحضور المباشر للشيء المضاف، تتحوّل اللوحة إلى فضاء للعرض. تُدمَج فيها عناصر متنوّعة تُحوَّل إلى مادة فنية. إن السعي وراء التشابه مع الطبيعة، وكذلك محاكاة الواقع من خلال الصورة، أصبحا موضع مساءلة، وكذلك فعل الرسم نفسه.</p><p>تظهر اللوحة كمنظومة مفككة، وغالبًا ما تُختزل إلى بنيتها الأساسية: الإطار والدعامة يتحوّلان إلى فضاءات ثلاثية الأبعاد، قريبة من النحت والتركيب الفني. إن هذا المسار لتحويل فعل الرسم – بل وربما التخلي عنه – يثير أسئلة جديدة حول تاريخ وتقاليد الرسم. وهو يستجوب العلاقة بين الشكل والمضمون، بين التجريد والواقع. ومن خلال إدماج شظايا من العالم المادي، تُعيد هذه الأعمال إدخال بُعد ملموس وتجدد العلاقة بين الرسم والواقع.</p>",
+    "rtl": true
+  },
+  "related_pages": [
+    { "type": "pour-aller-plus-loin", "slug": null, "label": { "fr": "Pour aller plus loin", "en": "Further reading", "ar": "لمعرفة المزيد" } },
+    { "type": "cartel", "slug": "erruas", "label": { "fr": "Safaa Erruas", "en": "Safaa Erruas", "ar": "صفاء الرواس" } }
+  ]
+}

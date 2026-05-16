@@ -248,41 +248,68 @@ function renderCartel(data, lang) {
   const fieldLabels = CARTEL_FIELD_LABELS[lang] || CARTEL_FIELD_LABELS.fr;
   const extTitle = EXTENDED_TITLE[lang] || EXTENDED_TITLE.fr;
   const chapterLabel = data.chapter_label?.[lang] || '';
-
-  // Construire le tableau cartel
   const cartelFields = ['artist', 'title_work', 'date', 'medium', 'dimensions', 'collection'];
-  const cartelRows = cartelFields
-    .filter(f => d[f])
-    .map(f => `
-      <tr>
-        <td>${fieldLabels[f]}</td>
-        <td>${d[f]}</td>
-      </tr>
+
+  function buildCartelTable(work) {
+    const rows = cartelFields
+      .filter(f => work[f])
+      .map(f => `<tr><td>${fieldLabels[f]}</td><td>${work[f]}</td></tr>`)
+      .join('');
+    return rows ? `<table class="cartel-table"><tbody>${rows}</tbody></table>` : '';
+  }
+
+  if (Array.isArray(d.works)) {
+    // Plusieurs œuvres par cartel
+    const worksHtml = d.works.map((work, i) => `
+      ${i > 0 ? '<hr class="work-divider" />' : ''}
+      ${work.image ? `<div class="artwork-image-wrap"><img class="artwork-image" src="${work.image}" alt="${work.title_work || ''}" loading="lazy" /></div>` : ''}
+      <h2 class="work-title">${work.title_work || ''}</h2>
+      ${buildCartelTable(work)}
     `).join('');
 
-  // Image
-  const imageHtml = data.image
-    ? `<img class="artwork-image" src="${data.image}" alt="${d.title_work || ''}" loading="lazy" />`
-    : `<span>${d.title_work || ''}</span>`;
-  const imageWrapClass = data.image ? 'artwork-image-wrap' : 'artwork-image-wrap no-image';
+    renderHTML(`
+      <article class="page-cartel">
+        ${chapterLabel ? `<p class="chapter-label">${chapterLabel}</p>` : ''}
+        <span class="page-tag">${label}</span>
+        <h1 class="page-title">${d.title || ''}</h1>
+        ${worksHtml}
+        ${d.extended_text ? `
+          <hr class="page-divider" />
+          <h2 class="cartel-extended-title">${extTitle}</h2>
+          <div class="cartel-extended">${formatBody(d.extended_text)}</div>
+        ` : ''}
+        ${renderPageNav(lang, data.chapter, 'cartel', data.slug)}
+      </article>
+    `);
+  } else {
+    // Œuvre unique (comportement existant)
+    const cartelRows = cartelFields
+      .filter(f => d[f])
+      .map(f => `<tr><td>${fieldLabels[f]}</td><td>${d[f]}</td></tr>`)
+      .join('');
+    const imageHtml = data.image
+      ? `<img class="artwork-image" src="${data.image}" alt="${d.title_work || ''}" loading="lazy" />`
+      : `<span>${d.title_work || ''}</span>`;
+    const imageWrapClass = data.image ? 'artwork-image-wrap' : 'artwork-image-wrap no-image';
 
-  renderHTML(`
-    <article class="page-cartel">
-      <div class="${imageWrapClass}">${imageHtml}</div>
-      ${chapterLabel ? `<p class="chapter-label">${chapterLabel}</p>` : ''}
-      <span class="page-tag">${label}</span>
-      <h1 class="page-title">${d.title_work || ''}</h1>
-      <p class="artist-name">${d.artist || ''}</p>
-      ${cartelRows ? `<table class="cartel-table"><tbody>${cartelRows}</tbody></table>` : ''}
-      ${d.cartel_text ? `<div class="cartel-notice">${formatBody(d.cartel_text)}</div>` : ''}
-      ${d.extended_text ? `
-        <hr class="page-divider" />
-        <h2 class="cartel-extended-title">${extTitle}</h2>
-        <div class="cartel-extended">${formatBody(d.extended_text)}</div>
-      ` : ''}
-      ${renderPageNav(lang, data.chapter, 'cartel', data.slug)}
-    </article>
-  `);
+    renderHTML(`
+      <article class="page-cartel">
+        <div class="${imageWrapClass}">${imageHtml}</div>
+        ${chapterLabel ? `<p class="chapter-label">${chapterLabel}</p>` : ''}
+        <span class="page-tag">${label}</span>
+        <h1 class="page-title">${d.title_work || ''}</h1>
+        <p class="artist-name">${d.artist || ''}</p>
+        ${cartelRows ? `<table class="cartel-table"><tbody>${cartelRows}</tbody></table>` : ''}
+        ${d.cartel_text ? `<div class="cartel-notice">${formatBody(d.cartel_text)}</div>` : ''}
+        ${d.extended_text ? `
+          <hr class="page-divider" />
+          <h2 class="cartel-extended-title">${extTitle}</h2>
+          <div class="cartel-extended">${formatBody(d.extended_text)}</div>
+        ` : ''}
+        ${renderPageNav(lang, data.chapter, 'cartel', data.slug)}
+      </article>
+    `);
+  }
 }
 
 function renderFocus(data, lang) {
@@ -460,7 +487,7 @@ async function navigate(hash) {
   buildMenu(lang, chapter);
 }
 
-function updateLangSwitcher(lang, chapter, type, slug) {
+function updateLangSwitcher(_lang, chapter, type, slug) {
   LANGS.forEach(l => {
     const btn = document.querySelector(`.lang-btn[data-lang="${l}"]`);
     if (btn) {
@@ -509,13 +536,78 @@ const MENU_STRUCTURE = [
   },
   {
     chapter: 'ch4',
-    label: { fr: 'Chapitre 4', en: 'Chapter 4', ar: 'الفصل الرابع' },
+    label: { fr: 'Chapitre 4 — Géométries collectives', en: 'Chapter 4 — Collective Geometries', ar: 'الفصل الرابع — الهندسات الجماعية' },
     pages: [
       { type: 'texte-salle', label: { fr: 'Texte de salle', en: 'Room text', ar: 'نص القاعة' } },
       { type: 'pour-aller-plus-loin', label: { fr: 'Pour aller plus loin', en: 'Further reading', ar: 'لمعرفة المزيد' } },
-      { type: 'cartel', slug: 'belkahia', label: { fr: 'Farid Belkahia', en: 'Farid Belkahia', ar: 'فريد بلقاية' } },
+      { type: 'cartel', slug: 'belkahia', label: { fr: 'Farid Belkahia', en: 'Farid Belkahia', ar: 'فريد بلكاهية' } },
       { type: 'cartel', slug: 'melehi', label: { fr: 'Mohamed Melehi', en: 'Mohamed Melehi', ar: 'محمد المليحي' } },
-      { type: 'focus', slug: 'belkahia', label: { fr: 'Focus — Belkahia', en: 'Focus — Belkahia', ar: 'تركيز — بلقاية' } }
+      { type: 'cartel', slug: 'chabaa', label: { fr: 'Mohammed Chabâa', en: 'Mohammed Chabâa', ar: 'محمد شبعة' } }
+    ]
+  },
+  {
+    chapter: 'ch5',
+    label: { fr: 'Chapitre 5 — Peintures du signe et écritures gestuelles', en: 'Chapter 5 — Sign Painting and Gestural Writing', ar: 'الفصل الخامس — لوحات الرمز والكتابات الإيمائية' },
+    pages: [
+      { type: 'texte-salle', label: { fr: 'Texte de salle', en: 'Room text', ar: 'نص القاعة' } },
+      { type: 'pour-aller-plus-loin', label: { fr: 'Pour aller plus loin', en: 'Further reading', ar: 'لمعرفة المزيد' } },
+      { type: 'cartel', slug: 'qotbi', label: { fr: 'Mehdi Qotbi', en: 'Mehdi Qotbi', ar: 'المهدي قطبي' } }
+    ]
+  },
+  {
+    chapter: 'ch6',
+    label: { fr: 'Chapitre 6 — Reconnexions libres à la culture populaire', en: 'Chapter 6 — Reconnecting to Popular Culture', ar: 'الفصل السادس — إعادة التواصل الحر مع الثقافة الشعبية' },
+    pages: [
+      { type: 'texte-salle', label: { fr: 'Texte de salle', en: 'Room text', ar: 'نص القاعة' } },
+      { type: 'pour-aller-plus-loin', label: { fr: 'Pour aller plus loin', en: 'Further reading', ar: 'لمعرفة المزيد' } },
+      { type: 'cartel', slug: 'chaibia', label: { fr: 'Chaïbia Talal', en: 'Chaïbia Talal', ar: 'الشعيبية طلال' } },
+      { type: 'focus', slug: 'chaibia', label: { fr: 'Focus — Chaïbia Talal', en: 'Focus — Chaïbia Talal', ar: 'تركيز — الشعيبية طلال' } }
+    ]
+  },
+  {
+    chapter: 'ch7',
+    label: { fr: 'Chapitre 7 — Transfigurations : artistes de l\'étrange et du merveilleux', en: 'Chapter 7 — Transfigurations: Artists of the Strange and Marvellous', ar: 'الفصل السابع — التحولات: فنانو الغريب والعجيب' },
+    pages: [
+      { type: 'texte-salle', label: { fr: 'Texte de salle', en: 'Room text', ar: 'نص القاعة' } },
+      { type: 'pour-aller-plus-loin', label: { fr: 'Pour aller plus loin', en: 'Further reading', ar: 'لمعرفة المزيد' } },
+      { type: 'cartel', slug: 'abouelouakar', label: { fr: 'Mohamed Abouelouakar', en: 'Mohamed Abouelouakar', ar: 'محمد أبو الوقار' } }
+    ]
+  },
+  {
+    chapter: 'ch8-1',
+    label: { fr: 'Chapitre 8.1 — Présences immatérielles', en: 'Chapter 8.1 — Immaterial Presences', ar: 'الفصل 8.1 — تواجدات لا مادية' },
+    pages: [
+      { type: 'texte-salle', label: { fr: 'Texte de salle', en: 'Room text', ar: 'نص القاعة' } },
+      { type: 'pour-aller-plus-loin', label: { fr: 'Pour aller plus loin', en: 'Further reading', ar: 'لمعرفة المزيد' } },
+      { type: 'cartel', slug: 'rabi', label: { fr: 'Abdelkébir Rabi\'', en: 'Abdelkébir Rabi\'', ar: 'عبد الكبير ربيع' } },
+      { type: 'focus', slug: 'rabi', label: { fr: 'Focus — Abdelkébir Rabi\'', en: 'Focus — Abdelkébir Rabi\'', ar: 'تركيز — عبد الكبير ربيع' } }
+    ]
+  },
+  {
+    chapter: 'ch8-2',
+    label: { fr: 'Chapitre 8.2 — Matérialités variables', en: 'Chapter 8.2 — Variable Materialities', ar: 'الفصل 8.2 — ماديات متغيرة' },
+    pages: [
+      { type: 'texte-salle', label: { fr: 'Texte de salle', en: 'Room text', ar: 'نص القاعة' } },
+      { type: 'pour-aller-plus-loin', label: { fr: 'Pour aller plus loin', en: 'Further reading', ar: 'لمعرفة المزيد' } },
+      { type: 'cartel', slug: 'bellamine', label: { fr: 'Fouad Bellamine', en: 'Fouad Bellamine', ar: 'فؤاد بلامين' } }
+    ]
+  },
+  {
+    chapter: 'ch9',
+    label: { fr: 'Chapitre 9 — De la peinture à l\'objet-tableau', en: 'Chapter 9 — From Painting to Object-Painting', ar: 'الفصل 9 — من الرسم إلى اللوحة-الشيء' },
+    pages: [
+      { type: 'texte-salle', label: { fr: 'Texte de salle', en: 'Room text', ar: 'نص القاعة' } },
+      { type: 'pour-aller-plus-loin', label: { fr: 'Pour aller plus loin', en: 'Further reading', ar: 'لمعرفة المزيد' } },
+      { type: 'cartel', slug: 'erruas', label: { fr: 'Safaa Erruas', en: 'Safaa Erruas', ar: 'صفاء الرواس' } }
+    ]
+  },
+  {
+    chapter: 'ch11',
+    label: { fr: 'Chapitre 11 — Fictions suspendues', en: 'Chapter 11 — Suspended Fictions', ar: 'الفصل 11 — خيالات معلّقة' },
+    pages: [
+      { type: 'texte-salle', label: { fr: 'Texte de salle', en: 'Room text', ar: 'نص القاعة' } },
+      { type: 'pour-aller-plus-loin', label: { fr: 'Pour aller plus loin', en: 'Further reading', ar: 'لمعرفة المزيد' } },
+      { type: 'cartel', slug: 'rezki', label: { fr: 'Amina Rezki', en: 'Amina Rezki', ar: 'أمينة رزقي' } }
     ]
   }
   // Ajouter vos autres chapitres ici…
@@ -528,35 +620,55 @@ function buildMenu(lang, activeChapter) {
   MENU_STRUCTURE.forEach(ch => {
     const isActive = ch.chapter === activeChapter;
     const chDiv = document.createElement('div');
-    chDiv.className = 'menu-chapter' + (isActive ? ' menu-chapter--active' : '');
+    chDiv.className = 'menu-chapter'
+      + (isActive ? ' menu-chapter--active menu-chapter--open' : '');
 
-    // Le titre du chapitre est un lien direct vers le texte de salle
+    // En-tête : bouton chevron + titre
+    const header = document.createElement('div');
+    header.className = 'menu-chapter-header';
+
+    // Bouton chevron
+    const toggle = document.createElement('button');
+    toggle.className = 'menu-chapter-toggle';
+    toggle.setAttribute('aria-label', 'Développer / réduire');
+    toggle.innerHTML = '<svg width="6" height="10" viewBox="0 0 6 10" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+    // Titre (lien vers le texte de salle)
     const chTitle = document.createElement('a');
     chTitle.className = 'menu-chapter-title';
     chTitle.textContent = ch.label[lang] || ch.label.fr;
     chTitle.href = buildHash(lang, ch.chapter, 'texte-salle', null);
     chTitle.onclick = () => closeMenu();
-    chDiv.appendChild(chTitle);
 
-    // Sous-pages uniquement pour le chapitre actif
-    if (isActive) {
-      const subPages = ch.pages.filter(p => p.type !== 'texte-salle');
-      if (subPages.length > 0) {
-        const ul = document.createElement('ul');
-        ul.className = 'menu-links';
+    header.appendChild(toggle);
+    header.appendChild(chTitle);
+    chDiv.appendChild(header);
 
-        subPages.forEach(page => {
-          const li = document.createElement('li');
-          const a = document.createElement('a');
-          a.href = buildHash(lang, ch.chapter, page.type, page.slug || null);
-          a.textContent = page.label[lang] || page.label.fr;
-          a.onclick = () => closeMenu();
-          li.appendChild(a);
-          ul.appendChild(li);
-        });
+    // Sous-pages (toujours construites, visibilité gérée par CSS)
+    const subPages = ch.pages.filter(p => p.type !== 'texte-salle');
+    if (subPages.length > 0) {
+      const ul = document.createElement('ul');
+      ul.className = 'menu-links';
 
-        chDiv.appendChild(ul);
-      }
+      subPages.forEach(page => {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = buildHash(lang, ch.chapter, page.type, page.slug || null);
+        a.textContent = page.label[lang] || page.label.fr;
+        a.onclick = () => closeMenu();
+        li.appendChild(a);
+        ul.appendChild(li);
+      });
+
+      chDiv.appendChild(ul);
+
+      // Clic sur le chevron : bascule l'état ouvert/fermé
+      toggle.onclick = (e) => {
+        e.preventDefault();
+        chDiv.classList.toggle('menu-chapter--open');
+      };
+    } else {
+      toggle.style.visibility = 'hidden';
     }
 
     menuContent.appendChild(chDiv);

@@ -1,0 +1,26 @@
+{
+  "type": "texte-salle",
+  "chapter": "ch11",
+  "chapter_label": {
+    "fr": "Chapitre 11",
+    "en": "Chapter 11",
+    "ar": "الفصل 11"
+  },
+  "fr": {
+    "title": "Fictions suspendues",
+    "body": "<p>Diversifiée et difficile à définir, la peinture des années quatre-vingt-dix à aujourd'hui s'inspire de la littérature et des formes de la culture populaire de son temps comme le cinéma, la photographie ou la bande dessinée, qui offrent une riche culture visuelle et des modèles de narration. Elle reprend leurs codes visuels et leurs façons de raconter des histoires, tout en questionnant la place du sujet dans l'image. En explorant les liens entre la représentation et la narration, elle interroge également la place de la fiction en peinture. Bien que totalement figuratives, les peintures réunies ici sont pour la plupart énigmatiques et ambiguës. Certaines offrent la possibilité d'élaboration d'une narration, mais celle-ci est volontairement fragmentaire et inachevée. Le spectateur doit alors combler les vides et imaginer la fiction que la peinture suggère sans jamais en dévoiler la totalité.</p><p>D'autres œuvres offrent quelques repères, esquissant une fiction à travers des indices visuels discrets, entre présence et absence, narration suspendue ou en construction. Ce flou volontaire entretient une énigme qui invite sans cesse le spectateur à puiser dans son imaginaire et à recourir à ses capacités d'invention. En refusant une narration claire et achevée, ces peintures maintiennent un suspense permanent, qui invite à s'interroger sur les conditions d'existence de la fiction en peinture.</p>"
+  },
+  "en": {
+    "title": "Suspended Fictions",
+    "body": "<p>Diverse and difficult to define, painting from the 1990s to the present draws its inspiration from the literature and popular culture of its time—cinema, photography and comic strips—which provide a rich visual culture and models for storytelling. It draws from their visual codes and narrative methods while questioning the position of the subject in the image. By exploring the links between representation and narrative, it also probes the role of fiction in painting. Although entirely figurative, the paintings gathered here are for the most part enigmatic and ambiguous. Some offer the possibility of a narrative, but this is deliberately fragmentary and unfinished. The viewer is left to fill in the blanks and imagine the story that the painting suggests, without ever revealing it in full.</p><p>Other works offer a few points of reference, sketching a fiction through discreet visual clues — between presence and absence, a suspended or unfolding narrative. This deliberate ambiguity sustains an enigma that constantly invites the viewer to draw upon their imagination and inventiveness. By refusing a clear and complete narrative, these paintings maintain permanent suspense, prompting reflection on the very conditions under which fiction can exist in painting.</p>"
+  },
+  "ar": {
+    "title": "خيالات معلّقة",
+    "body": "<p>تتسم اللوحات الفنية المنتمية إلى الحقبة الممتدة من تسعينيات القرن الماضي إلى يومنا هذا، بالتنوع وصعوبة التعريف، وهي تستلهم من الأدب وأشكال الثقافة الشعبية في عصرها مثل السينما والتصوير الفوتوغرافي أو القصص المصورة، التي تقدّم ثقافة بصرية غنية ونماذج للسرد. فهي تستعيد القواعد البصرية لهذه الثقافة وأساليبها في رواية القصص، مع مساءلة مكانة الموضوع داخل الصورة. ومن خلال استكشاف الروابط بين التمثيل والسرد، تطرح أيضًا سؤالًا حول موقع الخيال في الرسم.</p><p>وعلى الرغم من كونها تصويرية بالكامل، فإن اللوحات المعروضة هنا تبدو في معظمها غامضة ومبهمة. بعضها يتيح إمكانية صياغة سرد ما، لكنه يظل عمدًا جزئيًا وغير مكتمل. فعلى المشاهد حينها أن يملأ الفراغات ويتخيّل القصة التي توحي بها اللوحة دون أن تكشفها كليًا. بينما تقدّم أعمال أخرى بعض النقاط المرجعية، راسمةً خيالًا من خلال تلميحات بصرية خفية، بين الحضور والغياب، والسرد المعلق أو قيد الإنشاء. هذا الغموض المتعمّد يغذّي لغزًا يدعو المشاهد باستمرار إلى استثمار مخيّلته واللجوء إلى قدراته الإبداعية.</p><p>وبرفضها لسرد واضح ومكتمل، تحافظ هذه اللوحات على حالة من التشويق الدائم، يدعو إلى التساؤل حول شروط وجود الخيال داخل الرسم.</p>",
+    "rtl": true
+  },
+  "related_pages": [
+    { "type": "pour-aller-plus-loin", "slug": null, "label": { "fr": "Pour aller plus loin", "en": "Further reading", "ar": "لمعرفة المزيد" } },
+    { "type": "cartel", "slug": "rezki", "label": { "fr": "Amina Rezki", "en": "Amina Rezki", "ar": "أمينة رزقي" } }
+  ]
+}

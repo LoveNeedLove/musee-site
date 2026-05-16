@@ -1,0 +1,34 @@
+{
+  "type": "cartel",
+  "chapter": "ch9",
+  "slug": "erruas",
+  "image": "images/ch9/21780-safaa-erruas.jpg",
+  "fr": {
+    "title_work": "Sans titre",
+    "artist": "Safaa Erruas (née en 1976)",
+    "medium": "Lames de rasoir, gaze, fil blanc et aiguilles sur papier de soie",
+    "dimensions": "120 × 90 cm",
+    "collection": "N° inv 8669",
+    "extended_label": "En savoir plus sur cette œuvre",
+    "extended_text": "<p>Le papier coton ou de soie est l'un des supports privilégiés par Safaa Erruas. Elle l'apprécie pour sa présence physique, qu'elle compare à un corps avec lequel elle interagit. Ses œuvres sur papier témoignent de son intérêt pour des procédés qui modifient directement la surface du papier, comme l'incision, la piqûre et le froissage. L'incision crée un lien entre l'espace et la ligne, le volume et la surface, et transforme l'œuvre en un objet situé entre le dessin, la peinture et la sculpture. Ces gestes sont les premiers actes de création. Ils ne cherchent pas à produire une image, mais interrogent l'origine même de la représentation. En cela, le travail de Safaa Erruas marque une rupture avec la peinture traditionnelle, mais suggère une relation renouvelée au réel. Celle-ci passe par l'intégration d'objets du quotidien, qui deviennent des fragments concrets du monde matériel.</p>"
+  },
+  "en": {
+    "title_work": "Untitled",
+    "artist": "Safaa Erruas (born in 1976)",
+    "medium": "Razor blades, gauze, white thread and needles on silk paper",
+    "dimensions": "120 × 90 cm",
+    "collection": "N° inv 8669",
+    "extended_label": "More about this work",
+    "extended_text": "<p>Cotton or silk paper is one of Safaa Erruas' preferred media. She appreciates its physical presence, comparing it to a body with which she interacts. Her works on paper reflect her interest in processes that directly modify the surface of the paper, such as incision, puncture, or creasing. The incision creates a connection between space and line, volume and surface, and transforms the work into an object situated between drawing, painting, and sculpture. These gestures are the first acts of creation. They do not seek to produce an image, but question the very origin of representation. In this way, Safaa Erruas's work marks a break with traditional painting, but suggests a renewed relationship with reality. This is achieved by incorporating everyday objects, which become concrete fragments of the material world.</p>"
+  },
+  "ar": {
+    "title_work": "بدون عنوان",
+    "artist": "صفاء الرواس (مواليد 1976)",
+    "medium": "شفرات حلاقة، شاش، خيط أبيض، إبر على ورق حريري",
+    "dimensions": "120 × 90 cm",
+    "collection": "N° inv 8669",
+    "extended_label": "معرفة المزيد عن هذا العمل",
+    "extended_text": "<p>يُعدّ الورق القطني أو الحريري أحد المواد المفضّلة لدى صفاء الرواس. فهي تقدّره لوجوده المادي الذي تقارنه بجسد تتفاعل معه. وتشهد أعمالها على الورق باهتمامها بالعمليات التي تُغيّر سطح الورق مباشرة، مثل الشقّ، الوخز والتجعيد. يخلق الشقّ رابطًا بين الفضاء والخط، بين الحجم والسطح، ويحوّل العمل إلى كائن يقع بين الرسم، واللوحة، والنحت. تُشكّل هذه الإيماءات الخطوات الأولى للإبداع. فهي لا تسعى إلى إنتاج صورة، بل تطرح تساؤلات حول أصل التمثيل ذاته. ومن هذا المنطلق، يشكّل عمل صفاء الرواس قطيعة مع الرسم التقليدي، ويقترح علاقة متجدّدة مع الواقع. هذه العلاقة تتكون عبر إدماج أشياء من الحياة اليومية، التي تصبح شذرات ملموسة من العالم المادي.</p>",
+    "rtl": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "type": "cartel",
+  "chapter": "ch11",
+  "slug": "rezki",
+  "image": "images/ch11/Amina-Rezki-21787.jpg",
+  "fr": {
+    "title_work": "Sans titre",
+    "artist": "Amina Rezki (née en 1962)",
+    "date": "2018",
+    "medium": "Technique mixte",
+    "dimensions": "195 × 160 cm",
+    "collection": "N° inv 21787",
+    "extended_label": "En savoir plus sur cette œuvre",
+    "extended_text": "<p>Le portrait est le sujet de prédilection de l'artiste peintre Amina Rezki, qui en explore la dimension introspective. Son travail accorde une place centrale au corps, qui se révèle un lieu de fixation d'imaginaires, de codes sociaux et symboliques, mais aussi d'expériences existentielles et intimes. Un regard, un geste, l'allure d'un vêtement ou une posture, expriment avec intensité la charge émotionnelle et psychologique qui imprègne ses toiles. L'expression de ces états intérieurs est renforcée par le traitement très réaliste des figures, qui accorde à sa peinture un aspect photographique. Malgré l'illusion, sa peinture reste impénétrable et maintient la fiction en suspens. Ses œuvres invitent ainsi le spectateur à élaborer ses propres interprétations, à la fois multiples et ouvertes. Elles invitent également à questionner le principe de fiction, prise entre simulation et suspension narrative.</p>"
+  },
+  "en": {
+    "title_work": "Untitled",
+    "artist": "Amina Rezki (born in 1962)",
+    "date": "2018",
+    "medium": "Mixed media",
+    "dimensions": "195 × 160 cm",
+    "collection": "N° inv 21787",
+    "extended_label": "More about this work",
+    "extended_text": "<p>Portraiture is the preferred subject of painter Amina Rezki, who explores its introspective dimension. Her work gives pride of place to the body, which becomes a site where imaginaries, social and symbolic codes, and existential or intimate experiences are inscribed. A glance, a gesture, the drape of a garment or a shift in posture express with great intensity the emotional and psychological charge that permeates her canvases. The expression of these inner states is reinforced by the highly realistic treatment of her figures, which lends her painting a photographic aspect. Despite the illusion, her work remains impenetrable, keeping fiction perpetually in suspense. Her paintings thus invite viewers to develop their own interpretations — at once multiple and open-ended. They also prompt reflection on the principle of fiction, caught between simulation and suspended narration.</p>"
+  },
+  "ar": {
+    "title_work": "بدون عنوان",
+    "artist": "أمينة رزقي (مواليد 1962)",
+    "date": "2018",
+    "medium": "تقنية مختلطة",
+    "dimensions": "195 × 160 cm",
+    "collection": "N° inv 21787",
+    "extended_label": "معرفة المزيد عن هذا العمل",
+    "extended_text": "<p>يُشكّل البورتريه الموضوع المفضّل لدى الفنانة التشكيلية أمينة رزقي، التي تستكشف بُعده التأملي الذاتي. تُولي أعمالها مكانة مركزية للجسد، الذي يتجلّى كموقع لترسيخ المخيّلات، والأعراف الاجتماعية والرمزية، فضلًا عن التجارب الوجودية والحميمية. نظرة، حركة، مظهر لباس أو وضعية، تعبّر بكثافة عن الشحنة العاطفية والنفسية التي تُهيمن على لوحاتها. ويتعزز التعبير عن هذه الحالات الداخلية من خلال المعالجة الواقعية للغاية للشخصيات، مما يُضفي على لوحاتها طابعًا فوتوغرافيًا. وعلى الرغم من هذا الخداع البصري، تظل لوحاتها غامضةً، ويبقى الخيال معلقا. تدعو أعمالها المشاهد إلى صياغة تأويلاته الخاصة، المتعددة والمنفتحة في آن واحد. كما تدعو أيضًا إلى مساءلة مبدأ الخيال، المحاصر بين المحاكاة والسرد المعلق.</p>",
+    "rtl": true
+  }
+}

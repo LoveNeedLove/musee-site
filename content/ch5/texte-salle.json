@@ -1,0 +1,25 @@
+{
+  "type": "texte-salle",
+  "chapter": "ch5",
+  "chapter_label": {
+    "fr": "Chapitre 5",
+    "en": "Chapter 5",
+    "ar": "الفصل الخامس"
+  },
+  "fr": {
+    "title": "Peintures du signe et écritures gestuelles",
+    "body": "<p>L'École de Casablanca a laissé une empreinte durable sur l'art marocain, influençant plusieurs générations d'artistes. Certains, comme Malika Agueznay, Abdellah Hariri, Houssein Miloudi et Abderrahmane Rahoule, ont été formés directement au sein de l'école dans les années soixante. D'autres, à l'image de Mohamed Kacimi et Miloud Labied, ont été nourris par son esprit, bien au-delà des murs de l'institution et des douze années de direction de Farid Belkahia.</p><p>L'un des apports majeurs du mouvement réside dans le développement de l'abstraction géométrique et dans l'exploration des possibilités esthétiques et symboliques de la forme envisagée comme signe. De nombreux artistes s'en sont inspirés pour explorer divers systèmes d'écriture en intégrant des signes archétypaux et universels reliant le monde visible à des réalités plus profondes, qu'elles soient matérielles ou symboliques.</p><p>La recherche sur le signe s'enrichit aussi de l'influence de la calligraphie arabe, qui est interprétée comme un système d'écriture où les formes oscillent entre la lettre et le symbole. Les artistes qui s'approprient cette esthétique jouent sur les gestes et les tracés graphiques, réalisés au pinceau ou au calame. Chez Mehdi Qotbi par exemple, ces dessins d'écriture créent un langage capable de traduire la dimension ornementale du monde. D'autres approches de l'abstraction mettent en avant des formes plus organiques, parfois même sensuelles. Elles se situent à la croisée d'une peinture gestuelle et d'une construction géométrique de l'espace.</p>"
+  },
+  "en": {
+    "title": "Sign Painting and Gestural Writing",
+    "body": "<p>The Casablanca School left a lasting mark on Moroccan art, influencing several generations of artists. Some, such as Malika Agueznay, Abdellah Hariri, Houssein Miloudi, and Abderrahmane Rahoule, were students at the school in the 1960s. Others, such as Mohamed Kacimi and Miloud Labied, were inspired by its spirit, well beyond the walls of the institution and Farid Belkahia's twelve-year tenure as director.</p><p>One of the movement's major contributions lies in the development of geometric abstraction and the exploration of the aesthetic and symbolic possibilities of form as a sign. Many artists drew inspiration from this to explore various writing systems, incorporating archetypal and universal signs that link the visible world to deeper realities, whether material or symbolic.</p><p>Research into signs has also been enriched by the influence of Arabic calligraphy, which is interpreted as a writing system in which forms oscillate between letters and symbols. Artists who appropriate this aesthetic play with gesture and graphic lines, created with a brush or a reed pen. In Mehdi Qotbi's work, for example, these written drawings create a language capable of translating the ornamental dimension of the world. Other approaches to abstraction emphasise more organic, sometimes even sensual forms. They lie at the crossroads between gestural painting and geometric construction of space.</p>"
+  },
+  "ar": {
+    "title": "لوحات الرمز والكتابات الإيمائية",
+    "body": "<p>تركت مدرسة الدار البيضاء بصمةً خالدةً على الفن المغربي، مأثرةً أجيالا عديدة من الفنانين. بعضهم، مثل مليكة أڭزناي، وعبد الله حريري، والحسين الميلودي، وعبد الرحمن رحول، تلقوا تعليمهم وتدريبهم مباشرةً في المدرسة خلال ستينيات القرن الماضي. بينما تغذى آخرون، مثل محمد القاسمي وميلود لبيض، من روحها، الذي تجاوز جدران المؤسسة والاثني عشر عامًا تحت قيادة فريد بلكاهية.</p><p>تكمن إحدى أهم مساهمات هذه الحركة في تطوير التجريد الهندسي واستكشاف الإمكانيات الجمالية والرمزية للشكل كعلامة. وقد استلهم العديد من الفنانين منها لاستكشاف أنظمة كتابة متنوعة من خلال دمج رموز نموذجية وشمولية تربط العالم المرئي بحقائق أعمق، سواءً كانت مادية أم رمزية.</p><p>تأثرت الأبحاث حول الرموز أيضًا بالخط العربي، الذي يُعد نظامًا كتابيًا تتأرجح أشكاله بين الحرف والرمز. يعتمد الفنانون الذين يتبنون هذه الجمالية على الإيماءات والخطوط الرسومية، التي يتم تنفيذها بالفرشاة أو القلم. في أعمال المهدي قطبي، على سبيل المثال، تخلق هذه الرسومات الكتابية لغةً قادرةً على التعبير عن البُعد الزخرفي للعالم. وتُبرز مناهج أخرى للتجريد أشكالًا أكثر عضوية، بل وحسية أحيانًا. وهي تقع عند تقاطع الرسم الإيمائي والبناء الهندسي للمساحة.</p>"
+  },
+  "related_pages": [
+    { "type": "pour-aller-plus-loin", "slug": null, "label": { "fr": "Pour aller plus loin", "en": "Further reading", "ar": "لمعرفة المزيد" } },
+    { "type": "cartel", "slug": "qotbi", "label": { "fr": "Mehdi Qotbi", "en": "Mehdi Qotbi", "ar": "المهدي قطبي" } }
+  ]
+}

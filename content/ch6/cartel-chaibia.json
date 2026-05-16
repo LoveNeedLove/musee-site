@@ -1,0 +1,39 @@
+{
+  "type": "cartel",
+  "chapter": "ch6",
+  "slug": "chaibia",
+  "chapter_label": {
+    "fr": "Chapitre 6",
+    "en": "Chapter 6",
+    "ar": "الفصل السادس"
+  },
+  "image": "images/ch6/TALLAL-CHAIBIA-8506.jpg",
+  "fr": {
+    "title_work": "Sans titre",
+    "artist": "Chaïbia Talal (1929 – 2004)",
+    "medium": "Gouache sur papier",
+    "dimensions": "108 × 77 cm",
+    "collection": "N° inv 8506",
+    "extended_text": "<p>Les œuvres de Chaïbia mettent le plus souvent en scène des personnages représentés de façon simple et ludique dans une atmosphère festive, caractéristique de ses compositions. On y retrouve souvent des éléments inspirés des arts textiles, comme des motifs rappelant les fils d'un métier à tisser, des franges nouées ou encore des bordures brodées, semblables à celles des vêtements traditionnels qu'elle aimait porter. Chaïbia cherche à traduire une vision personnelle du monde à travers un langage qui mêle formes figuratives et abstraites. Dans ses œuvres, les éléments s'imbriquent, brouillant la distinction entre figures et arrière-plan. Les contours épais des figures se transforment en formes géométriques, tandis que les traits énergiques et les lignes fluides marquent la surface et laissent apparaître le geste. La sensation de mouvement est accentuée par l'alternance de couleurs vibrantes. La coexistence de ces formes fait référence au travail de la mémoire, qui fait vivre de manière simultanée images et sensations.</p>"
+  },
+  "en": {
+    "title_work": "Untitled",
+    "artist": "Chaïbia Talal (1929 – 2004)",
+    "medium": "Gouache on paper",
+    "dimensions": "108 × 77 cm",
+    "collection": "N° inv 8506",
+    "extended_text": "<p>Chaïbia's works most often depict figures rendered in a simple and playful manner, set within the festive atmosphere characteristic of her compositions. They often include elements inspired by textile arts, such as patterns reminiscent of loom threads, knotted fringes, and embroidered borders similar to those found on the traditional garments she favoured. Chaïbia sought to convey a personal vision of the world through a language that blends figurative and abstract forms. In her works, the elements intertwine, blurring the distinction between figures and background. The thick outlines of her figures transform into geometric shapes, while energetic strokes and fluid lines animate the surface, revealing the trace of gesture. The sense of movement is heightened by the alternation of vibrant colours. The coexistence of these forms evokes the workings of memory, in which images and sensations come to life simultaneously.</p>"
+  },
+  "ar": {
+    "title_work": "بدون عنوان",
+    "artist": "الشعيبة طلال (1929 – 2004)",
+    "medium": "غواش على ورق",
+    "dimensions": "108 × 77 cm",
+    "collection": "N° inv 8506",
+    "extended_text": "<p>غالبًا ما تتميز أعمال الشعيبية بشخصيات مصوَّرة بطريقة بسيطة ومرحة في جو احتفالي، وهو ما يميز مؤلفاتها. وغالبًا ما تتضمن عناصر مستوحاة من فنون النسيج، مثل الزخارف التي تذكّرنا بخيوط النول، أو الشراشيب المعقودة، أو الحواف المطرزة، على غرار تلك الموجودة في الملابس التقليدية التي كانت تحب ارتداءها. تسعى الشعيبية إلى نقل رؤية شخصية للعالم من خلال لغة تمزج بين الأشكال التصويرية والتجريدية. في أعمالها، تتشابك العناصر، مما يطمس التمييز بين الشخصيات والخلفية. تتحول الخطوط العريضة السميكة للهياكل إلى أشكال هندسية، بينما تميّز الضربات النشطة والخطوط الانسيابية السطح وتكشف عن الحركة. ويزداد الإحساس بالحركة من خلال تناوب الألوان الزاهية. ويشير تعايش هذه الأشكال إلى عمل الذاكرة، الذي يستحضر الصور والأحاسيس في آن واحد.</p>"
+  },
+  "related_pages": [
+    { "type": "texte-salle", "slug": null, "label": { "fr": "Texte de salle", "en": "Room text", "ar": "نص القاعة" } },
+    { "type": "focus", "slug": "chaibia", "label": { "fr": "Focus — Chaïbia Talal", "en": "Focus — Chaïbia Talal", "ar": "تركيز — الشعيبية طلال" } }
+  ]
+}

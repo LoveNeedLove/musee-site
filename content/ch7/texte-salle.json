@@ -1,0 +1,25 @@
+{
+  "type": "texte-salle",
+  "chapter": "ch7",
+  "chapter_label": {
+    "fr": "Chapitre 7",
+    "en": "Chapter 7",
+    "ar": "الفصل السابع"
+  },
+  "fr": {
+    "title": "Transfigurations : artistes de l'étrange et du merveilleux",
+    "body": "<p>Durant les années soixante et les décennies suivantes, la question de l'abstraction divise et révèle différentes approches au sein de la scène artistique marocaine. Si certains artistes en font leur langage privilégié, d'autres explorent des pratiques figuratives qui dialoguent avec elle, s'y opposent ou s'en détachent. Le rapport à la réalité, qu'elle soit métamorphosée ou augmentée, constitue le cœur de ces pratiques figuratives. Chaque forme, chaque couleur peut produire diverses significations et acquérir une dimension symbolique. Ce jeu d'interprétations transforme le monde réel, lui donnant parfois l'aspect de l'étrange ou du merveilleux.</p><p>Pour certains artistes, ce lien à un réel transfiguré traduit une vision artistique marginale dans le contexte de l'après-indépendance. Hossein Tallal, par exemple, rejette l'abstraction, qu'il perçoit comme porteuse d'une vision utopiste de l'art engagé, visant à façonner un idéal collectif. D'autres positions se consolident en marge des discussions autour du rôle social de l'art et s'intègrent au champ artistique marocain dans d'autres contextes historiques. Quelles que soient leurs orientations, ces œuvres interrogent la condition humaine et son essence à travers des visions oniriques ou cauchemardesques, jouant avec les symboles pour les détourner ou les réinventer. Elles représentent des figures, des objets et des scènes visuelles extraordinaires, étonnantes, parfois irrationnelles, qui bousculent les repères du spectateur. Bien que ces démarches puissent sembler opposées, elles se croisent souvent dans la réflexion et l'expérimentation des artistes.</p>"
+  },
+  "en": {
+    "title": "Transfigurations: Artists of the Strange and Marvellous",
+    "body": "<p>During the 1960s and the following decades, the question of abstraction divided the Moroccan art scene, revealing different approaches within. While some artists adopted it as their preferred language, others explored figurative practices that engaged in dialogue with, opposed, or broke away from it. The relationship with reality—whether metamorphosed or augmented—lies at the heart of these figurative practices. Each shape or colour can produce multiple meanings and acquire a symbolic dimension. This play of interpretations transforms the real world, sometimes giving it a strange or marvellous appearance.</p><p>For some artists, this link to a transfigured reality reflects a marginal artistic vision in the post-independence context. Hossein Tallal, for example, rejected abstraction, which he perceived as a utopian vision of socially engaged art aiming to a collective ideal. Other positions developed on the periphery of discussions about the social role of art, and became part of the Moroccan artistic field in other historical contexts. Whatever their orientation, these works probe the human condition and its essence through dreamlike or nightmarish visions, playing with symbols to subvert or reinvent them. They depict figures, objects, and scenes that are extraordinary, surprising, and sometimes irrational – disrupting the viewer's sense of familiarity. Though these approaches may seem opposed, they often converge through the artists' shared engagement with reflection and experimentation.</p>"
+  },
+  "ar": {
+    "title": "التحولات: فنانو الغريب والعجيب",
+    "body": "<p>خلال ستينيات القرن الماضي والعقود التي تلتها، قسمت مسألة التجريد الآراء وكشفت عن مقاربات مختلفة داخل المشهد الفني المغربي. فبينما اتخذه بعض الفنانين لغتهم الأساسية، استكشف آخرون ممارسات تصويرية تفاعلت معه أو عارضته أو ابتعدت عنه. وتُشكل العلاقة بالواقع، سواءً كانت مُحَوَّلة أم مُعَزَّزة، جوهر هذه الممارسات التصويرية. فكل شكل وكل لون قادر على إنتاج معانٍ متنوعة واكتساب بُعد رمزي. هذا التفاعل بين التفسيرات يُغيِّر العالم الواقعي، مانحًا إياه أحيانًا مظهر الغريب أو العجيب.</p><p>بالنسبة لبعض الفنانين، يعكس هذا الارتباط بالواقع المُتحوّل رؤية فنية هامشية في سياق ما بعد الاستقلال. على سبيل المثال، يرفض الحسين طلال التجريد، ويراه تجسيدًا لرؤية طوباوية للفن الملتزم، تهدف إلى صياغة نموذج جماعي مثالي. تترسخ مواقف أخرى على هامش النقاشات الدائرة حول الدور الاجتماعي للفن، وتندمج في المشهد الفني المغربي في سياقات تاريخية أخرى. مهما كانت توجهاتها، تُسائل هذه الأعمال الحالة الإنسانية وجوهرها من خلال رؤى حالمة أو كابوسية، تلعب بالرموز لتحويلها أو إعادة ابتكارها. إنها تُمثل شخصيات وأشياء ومشاهد بصرية مدهشة ومذهلة، وأحيانًا غير عقلانية، تتحدى تصورات المُشاهد. ورغم أن هذه التوجهات قد تبدو متعارضة، إلا أنها غالبًا ما تتقاطع في تفكير الفنانين وتجاربهم.</p>"
+  },
+  "related_pages": [
+    { "type": "pour-aller-plus-loin", "slug": null, "label": { "fr": "Pour aller plus loin", "en": "Further reading", "ar": "لمعرفة المزيد" } },
+    { "type": "cartel", "slug": "abouelouakar", "label": { "fr": "Mohamed Abouelouakar", "en": "Mohamed Abouelouakar", "ar": "محمد أبو الوقار" } }
+  ]
+}

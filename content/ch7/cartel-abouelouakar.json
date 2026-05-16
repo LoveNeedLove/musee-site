@@ -1,0 +1,39 @@
+{
+  "type": "cartel",
+  "chapter": "ch7",
+  "slug": "abouelouakar",
+  "chapter_label": {
+    "fr": "Chapitre 7",
+    "en": "Chapter 7",
+    "ar": "الفصل السابع"
+  },
+  "image": "images/ch7/ABOUELOUAKAR---22006--1-.jpg",
+  "fr": {
+    "title_work": "Derrière le miroir",
+    "artist": "Mohamed Abouelouakar (1946 – 2022)",
+    "medium": "Acrylique sur toile",
+    "dimensions": "180 × 130 cm",
+    "collection": "N° inv 22006",
+    "extended_text": "<p>Les références à la mystique musulmane et à la littérature religieuse judéo-chrétienne occupent une place importante dans la peinture de Mohamed Abouelouakar. Ainsi, le thème de l'ascension et de la chute, symbole du cheminement spirituel, revient régulièrement dans ses peintures. Il illustre ce passage entre deux états par des corps suspendus entre ciel et terre. Dans <em>Derrière le miroir</em>, la chute est représentée comme un mouvement irréversible succédant à l'ascension. Cette dynamique est renforcée par des forces opposées : la figure centrale semble, d'un côté, portée vers le haut par un mouvement ascensionnel, et de l'autre, attirée vers le bas par une gravité qui annonce sa chute vertigineuse. L'emploi dramatique et expressif de la couleur, ainsi que le contraste entre le noir et le blanc, accentue cette représentation spirituelle d'une condition humaine marquée par un équilibre fragile entre élévation et chute.</p>"
+  },
+  "en": {
+    "title_work": "Behind the mirror",
+    "artist": "Mohamed Abouelouakar (1946 – 2022)",
+    "medium": "Acrylic on canvas",
+    "dimensions": "180 × 130 cm",
+    "collection": "N° inv 22006",
+    "extended_text": "<p>References to Muslim mysticism and Judeo-Christian religious literature feature prominently in Mohamed Abouelouakar's paintings. The theme of ascent and fall—symbolising spiritual journey—recurs frequently in his work. He illustrates this transition between two states through bodies suspended between heaven and earth. In <em>Derrière le miroir</em> (Behind the mirror), the fall is depicted as an irreversible movement that follows ascension. This dynamic is reinforced by opposing forces: the central figure seems, on the one hand, to be drawn upward in ascent, and on the other, to be pulled downwards by a gravity that foretells its vertiginous descent. The dramatic and expressive use of colour, as well as the contrast between black and white, intensifies this spiritual representation of a human condition marked by the fragile balance between rise and fall.</p>"
+  },
+  "ar": {
+    "title_work": "خلف المرآة",
+    "artist": "محمد أبو الوقار (1946 – 2022)",
+    "medium": "أكريليك على قماش",
+    "dimensions": "180 × 130 cm",
+    "collection": "N° inv 22006",
+    "extended_text": "<p>تلعب الإشارات إلى التصوف الإسلامي والأدب الديني اليهودي المسيحي دورًا هامًا في لوحات محمد أبو الوقار. يتكرر موضوع الصعود والسقوط في أعماله، كرمز للمسار الروحي. يمثّل هذا الانتقال بين حالتين من خلال أجسام معلقة بين السماء والأرض. في لوحة <em>خلف المرآة</em>، يمثّل السقوط كحركة لا رجعة فيها تتبع الصعود. تُعزِّز قوى متعارضة هذه الديناميكية: تبدو الشخصية المركزية، من جهة، وكأنها مرفوعة إلى أعلى بحركة صاعدة، ومن جهة أخرى، مسحوبة إلى أسفل بفعل جاذبية تُنذر بسقوطها المذهل. يُبرز الاستخدام الدرامي والمعبّر للألوان، بالإضافة إلى التباين بين الأسود والأبيض، هذا التمثيل الروحي للحالة الإنسانية، الذي يتسم بتوازن هش بين الارتفاع والسقوط.</p>"
+  },
+  "related_pages": [
+    { "type": "texte-salle", "slug": null, "label": { "fr": "Texte de salle", "en": "Room text", "ar": "نص القاعة" } },
+    { "type": "pour-aller-plus-loin", "slug": null, "label": { "fr": "Pour aller plus loin", "en": "Further reading", "ar": "لمعرفة المزيد" } }
+  ]
+}

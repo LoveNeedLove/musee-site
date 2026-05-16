@@ -7,15 +7,37 @@
     "ar": "الفصل الرابع"
   },
   "fr": {
-    "title": "La modernité marocaine",
-    "body": "À remplacer : copiez ici le texte de salle en français.\n\nDeuxième paragraphe."
+    "title": "Géométries collectives",
+    "body": "<p>Après avoir parcouru les grandes capitales artistiques d'Europe et des États-Unis, Farid Belkahia, Mohammed Melehi et Mohammed Chabâa choisissent de revenir au Maroc pour participer activement à la consolidation d'une indépendance culturelle. Ils jouent un rôle central dans la transformation de l'enseignement artistique à l'École des Beaux-Arts de Casablanca. Farid Belkahia, qui dirige l'établissement de 1962 à 1974, s'entoure rapidement d'une équipe composée des premiers artistes enseignants marocains : Mohammed Melehi, Mohammed Chabâa, Mohamed Ataallah, Mohamed Hamidi et Mustapha Hafid.</p><p>Ensemble, ils développent une approche pédagogique innovante qui rompt avec le modèle académique hérité du protectorat français. Se libérant de la peinture de chevalet, ils s'inspirent des arts décoratifs, des traditions populaires et du patrimoine artistique marocain. Dans ces formes et motifs issus de la culture marocaine, ils perçoivent un langage géométrique et abstrait d'une grande richesse. Ils y découvrent un système géométrique et abstrait riche d'une variété infinie de formes, de motifs et de symboles.</p><p>Leurs expérimentations artistiques les conduisent à une peinture abstraite qui dépasse la séparation imposée sous le protectorat entre Beaux-Arts et arts décoratifs. Ils accordent à cette nouvelle approche une dimension sociale : l'art doit être accessible à tous et contribuer à une éducation visuelle collective. À travers la force des formes et des couleurs, ils cherchent à toucher le regard et la sensibilité du public marocain.</p>"
   },
   "en": {
-    "title": "Moroccan Modernity",
-    "body": "Replace this text: paste the room text in English here.\n\nSecond paragraph."
+    "title": "Collective Geometries",
+    "body": "<p>After exploring the great artistic capitals of Europe and the United States, Farid Belkahia, Mohammed Melehi, and Mohammed Chabâa chose to return to Morocco to actively participate in the consolidation of cultural independence. They played a central role in transforming art education at the Casablanca School of Fine Arts. Farid Belkahia, who ran the school from 1962 to 1974, quickly surrounded himself with a team of the first Moroccan teaching artists: Mohammed Melehi, Mohammed Chabâa, Mohamed Ataallah, Mohamed Hamidi, and Mustapha Hafid.</p><p>Together, they developed an innovative teaching approach that broke with the academic model inherited from the French protectorate. Freeing themselves from easel painting, they drew inspiration from the decorative arts, popular traditions, and Morocco's artistic heritage. In these forms and motifs derived from Moroccan culture, they perceived a rich geometric and abstract language. They discovered a geometric and abstract system rich in an infinite variety of shapes, patterns, and symbols.</p><p>Their artistic experiments led them to an abstract style of painting that transcended the protectorate's imposition of a separation between the fine arts and the decorative arts. They gave this new approach a social dimension: art had to be accessible to all and contribute to a collective visual education. Through the power of shapes and colours, they sought to capture the attention and sensitivity of the Moroccan public.</p>"
   },
   "ar": {
-    "title": "الحداثة المغربية",
-    "body": "استبدل هذا النص: الصق نص القاعة باللغة العربية هنا.\n\nفقرة ثانية."
-  }
+    "title": "الهندسات الجماعية",
+    "body": "<p>بعد أن جابوا كبرى العواصم الفنية في أوروبا والولايات المتحدة، اختار فريد بلكاهية ومحمد المليحي ومحمد شبعة العودة إلى المغرب للمشاركة بنشاط في ترسيخ الاستقلال الثقافي. وقد لعبوا دورًا محوريًا في تطوير التعليم الفني في مدرسة الدار البيضاء للفنون الجميلة. فريد بلكاهية، الذي أدار المؤسسة من عام 1962 إلى عام 1974، أحاط نفسه بفريق عمل مؤلف من أوائل الفنانين المغاربة في التدريس: محمد المليحي، ومحمد شبعة، ومحمد أطاع الله، ومحمد حميدي، ومصطفى حفيظ.</p><p>معًا، طوروا نهجًا تربويًا مبتكرًا كسر النموذج الأكاديمي الموروث من الحماية الفرنسية. بتحررهم من الرسم على الحامل، استلهموا من الفنون الزخرفية والتقاليد الشعبية والتراث الفني المغربي. في هذه الأشكال والزخارف المستمدة من الثقافة المغربية، لمسوا لغة هندسية وتجريدية غنية للغاية. اكتشفوا فيها نظامًا هندسيًا وتجريديًا غنيًا بتنوع لا حصر له من الأشكال والأنماط والرموز.</p><p>قادتهم تجاربهم الفنية إلى فن تجريدي تجاوز الفصل الذي فرضته الحماية الفرنسية بين الفنون التشكيلية والفنون الزخرفية. وأضفوا على هذا النهج الجديد بُعدًا اجتماعيًا: يجب أن يكون الفن في متناول الجميع وأن يُسهم في التثقيف البصري الجماعي. ومن خلال قوة الأشكال والألوان، سعوا لجذب انتباه الجمهور المغربي وإثارة حساسيته.</p>"
+  },
+  "related_pages": [
+    {
+      "type": "pour-aller-plus-loin",
+      "slug": null,
+      "label": { "fr": "Pour aller plus loin", "en": "Further reading", "ar": "لمعرفة المزيد" }
+    },
+    {
+      "type": "cartel",
+      "slug": "belkahia",
+      "label": { "fr": "Farid Belkahia", "en": "Farid Belkahia", "ar": "فريد بلكاهية" }
+    },
+    {
+      "type": "cartel",
+      "slug": "melehi",
+      "label": { "fr": "Mohamed Melehi", "en": "Mohamed Melehi", "ar": "محمد المليحي" }
+    },
+    {
+      "type": "cartel",
+      "slug": "chabaa",
+      "label": { "fr": "Mohammed Chabâa", "en": "Mohammed Chabâa", "ar": "محمد شبعة" }
+    }
+  ]
 }

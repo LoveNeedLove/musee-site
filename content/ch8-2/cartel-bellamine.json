@@ -1,0 +1,42 @@
+{
+  "type": "cartel",
+  "chapter": "ch8-2",
+  "chapter_label": {
+    "fr": "Chapitre 8.2",
+    "en": "Chapter 8.2",
+    "ar": "الفصل 8.2"
+  },
+  "slug": "bellamine",
+  "image": "images/ch8-2/Fouad-Bellamine-22093.jpg",
+  "fr": {
+    "title_work": "Sans titre",
+    "artist": "Fouad Bellamine (né en 1950)",
+    "date": "2011",
+    "medium": "Huile sur toile",
+    "dimensions": "165 × 150 cm",
+    "collection": "N° inv 22093",
+    "extended_text": "<p>L'œuvre de Fouad Bellamine s'organise autour d'un dialogue entre espace architectural et peinture. Ses toiles, photographies et installations explorent deux dimensions de l'espace. La première se réfère à l'espace représenté, conçu par Bellamine comme une scène qui accueille des éléments récurrents de son travail pictural : arches, niches, dômes, parallélépipèdes et marabouts. La seconde renvoie à l'espace présenté, qui correspond à celui de l'installation. Cet espace ne se limite pas au regard mais sollicite plusieurs sens et prend en compte le lien de l'œuvre à son environnement. Dans ses peintures, ces principes se rejoignent lorsque l'artiste met en relation l'œuvre et l'espace qui l'accueille. De grand format, elles se distinguent par leur capacité à intégrer pleinement le champ de perception du spectateur. Cet échange passe par la couleur et par la lumière, qui semble émaner de ses peintures et se diffuser dans leur environnement.</p>"
+  },
+  "en": {
+    "title_work": "Untitled",
+    "artist": "Fouad Bellamine (born in 1950)",
+    "date": "2011",
+    "medium": "Oil on canvas",
+    "dimensions": "165 × 150 cm",
+    "collection": "N° inv 22093",
+    "extended_text": "<p>Fouad Bellamine&rsquo;s work is structured around a dialogue between architectural space and painting. His paintings, photographs, and installations explore two distinct spatial dimensions. The first concerns represented space &ndash; conceived by Bellamine as a stage for the recurring elements of his pictorial work: arches, niches, domes, parallelepipeds and marabouts. The second refers to the presented space, which corresponds to that of the installation. This space is not limited to the eye, but engages multiple senses to recognise the relationship between the work and its environment. In his paintings, these principles converge as Bellamine establishes a dynamic play between the work and the space that contains it. His often large-format paintings possess a unique capacity to fully integrate the viewer&rsquo;s field of perception. This exchange operates through colour and light, which seem to emanate from the canvas itself and diffuse outward into its surroundings.</p>"
+  },
+  "ar": {
+    "title_work": "بدون عنوان",
+    "artist": "فؤاد بلامين (مواليد 1950)",
+    "date": "2011",
+    "medium": "صباغة زيتية على قماش",
+    "dimensions": "165 × 150 cm",
+    "collection": "N° inv 22093",
+    "extended_text": "<p>يدور عمل فؤاد بلامين حول حوار بين الفضاء المعماري والرسم. تستكشف لوحاته وصوره وتركيباته الفنية بُعدين من أبعاد الفضاء. يشير الأول إلى الفضاء المُمَثَّل، الذي يصوره بلامين كمسرح يدمج عناصر متكررة من أعماله التصويرية: الأقواس، والمحاريب، والقبب، والمكعبات، والأضرحة. يشير الثاني إلى الفضاء المعروض، والذي يطابق فضاء التركيب. لا يقتصر هذا الفضاء على النظرة، بل يشرك حواسًا متعددة ويأخذ بعين الاعتبار علاقة العمل ببيئته. في لوحاته، تتلاقى هذه المبادئ عندما يُنشئ الفنان صلة بين العمل الفني والفضاء الذي يضمه. تتميز هذه اللوحات، ذات الحجم الكبير، بقدرتها على دمج مجال إدراك المُشاهِد بشكل كامل. يتحقق هذا التبادل من خلال اللون والضوء، الذي يبدو أنه ينبعث من لوحاته وينتشر في محيطها.</p>"
+  },
+  "related_pages": [
+    { "type": "texte-salle", "slug": null, "label": { "fr": "Texte de salle", "en": "Room text", "ar": "نص القاعة" } },
+    { "type": "pour-aller-plus-loin", "slug": null, "label": { "fr": "Pour aller plus loin", "en": "Further reading", "ar": "لمعرفة المزيد" } }
+  ]
+}

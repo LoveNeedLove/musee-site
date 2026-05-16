@@ -1,0 +1,26 @@
+{
+  "type": "texte-salle",
+  "chapter": "ch6",
+  "chapter_label": {
+    "fr": "Chapitre 6",
+    "en": "Chapter 6",
+    "ar": "الفصل السادس"
+  },
+  "fr": {
+    "title": "Reconnexions libres à la culture populaire",
+    "body": "<p>Alors que les artistes de l'École de Casablanca poursuivent leur exploration de l'abstraction, en parallèle, d'autres peintres s'inspirent des arts et traditions culturelles marocains pour créer des œuvres figuratives aux dimensions narratives et fictionnelles. Ils sont les auteurs d'une peinture pouvant être qualifiée de populaire, parce qu'elle fait référence à des coutumes et des modes de vie partagés entre les mondes citadin et rural, mais aussi parce qu'elle traduit une sensibilité collective. Contrairement aux peintres de l'École de Casablanca, qui intègrent les codes stylistiques et symboliques des arts populaires dans leur recherche plastique conceptuelle, ces artistes se concentrent sur la représentation de sujets ancrés dans le quotidien et l'imaginaire collectif. Beaucoup d'entre eux sont autodidactes et se situent parfois en marge du métier et du statut traditionnel d'artiste peintre professionnel. Certains ont bénéficié d'un encadrement dans les ateliers artistiques mis en place par le ministère de la jeunesse et des sports après l'indépendance. Malgré des parcours variés, ces artistes partagent une volonté commune : affirmer une expression picturale libre et personnelle, en résonance avec la culture populaire marocaine et dans certains cas, avec la réalité sociale et politique contemporaine.</p>"
+  },
+  "en": {
+    "title": "Reconnecting to Popular Culture",
+    "body": "<p>While the artists of the Casablanca School continued to explore abstraction, other painters drew inspiration from Moroccan arts and cultural traditions to create figurative works with narrative and fictional dimensions. These artists produced a form of paintings that may be described as popular, as they refer to customs and ways of life shared between the urban and rural worlds, conveying a collective sensibility.</p><p>Unlike the painters of the Casablanca School, who incorporate the stylistic and symbolic codes of popular art into their conceptual visual research, these artists focus on representing subjects rooted in everyday life and the collective imagination. Many of them are self-taught and often positioned at the periphery of the traditional painter's professional status and practice. Some received training in art workshops set up by the ministry of youth and sports after independence. Despite their varied backgrounds, these artists share a common aim: to assert a free and personal pictorial expression that resonates with Moroccan popular culture and, in certain cases, with contemporary social and political realities.</p>"
+  },
+  "ar": {
+    "title": "إعادة التواصل الحر مع الثقافة الشعبية",
+    "body": "<p>بينما واصل فنانو مدرسة الدار البيضاء استكشافهم للتجريد، استلهم رسامون آخرون من الفنون والتقاليد الثقافية المغربية لإبداع أعمال تصويرية ذات أبعاد سردية وخيالية. لقد ابتكروا أسلوبًا في الرسم يمكن وصفه بالشعبي، لأنه يشير إلى عادات وأنماط عيش مشتركة بين العالمين الحضري والقروي، وكذلك لأنه يعكس حساسية جماعية. وعلى عكس رسامي مدرسة الدار البيضاء، الذين أدمجوا القواعد الأسلوبية والرمزية للفنون الشعبية في أبحاثهم التشكيلية المفاهيمية، ركز هؤلاء الفنانون على تمثيل مواضيع متجذرة في الحياة اليومية والخيال الجماعي. كان العديد منهم عصاميين، وتموقعوا أحيانًا خارج نطاق مهنة الرسام المحترف ومكانته التقليدية. وقد استفاد البعض منهم من التأطير الذي أتيح في الورشات الفنية التي أقامتها وزارة الشباب والرياضة بعد الاستقلال. وعلى الرغم من خلفياتهم المتنوعة، يشترك هؤلاء الفنانون في رغبة مشتركة: التأكيد على تعبير تصويري حر وشخصي، يتماشى مع الثقافة الشعبية المغربية، وفي بعض الحالات، مع الواقع الاجتماعي والسياسي المعاصر.</p>"
+  },
+  "related_pages": [
+    { "type": "pour-aller-plus-loin", "slug": null, "label": { "fr": "Pour aller plus loin", "en": "Further reading", "ar": "لمعرفة المزيد" } },
+    { "type": "cartel", "slug": "chaibia", "label": { "fr": "Chaïbia Talal", "en": "Chaïbia Talal", "ar": "الشعيبية طلال" } },
+    { "type": "focus", "slug": "chaibia", "label": { "fr": "Focus — Chaïbia Talal", "en": "Focus — Chaïbia Talal", "ar": "تركيز — الشعيبية طلال" } }
+  ]
+}

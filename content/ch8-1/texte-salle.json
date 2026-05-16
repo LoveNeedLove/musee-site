@@ -1,0 +1,26 @@
+{
+  "type": "texte-salle",
+  "chapter": "ch8-1",
+  "chapter_label": {
+    "fr": "Chapitre 8.1",
+    "en": "Chapter 8.1",
+    "ar": "الفصل 8.1"
+  },
+  "fr": {
+    "title": "Présences immatérielles",
+    "body": "<p>Depuis l'émergence de la peinture abstraite au Maroc à la fin des années cinquante, les notions d'abstraction, de réel et de représentation ont beaucoup évolué. À partir des années quatre-vingt, la peinture intègre des formes variées d'abstraction, mêlant références à l'histoire de l'art et aux trajectoires artistiques individuelles. Cette multiplicité de références qui caractérise l'époque révèle une pluralité de notions et d'approches de l'abstraction.</p><p>Malgré leurs différences, les peintures ici réunies révèlent un questionnement partagé par leurs auteurs sur la relation entre la matérialité et l'immatérialité. Elles interrogent ainsi la peinture elle-même et invitent à redécouvrir son essence. Certains artistes exploitent les propriétés physiques du médium pour transmettre une présence sensible. Pour eux, l'acte de peindre est une expérience à la fois technique et sensorielle, qui mobilise support, outil et geste. D'autres artistes, au contraire, explorent la dématérialisation des formes. Leurs œuvres tentent de rendre perceptible l'invisible : effets optiques, vibrations lumineuses, mouvement ou souffle. À travers la matière, ils ouvrent un chemin vers l'immatériel.</p>"
+  },
+  "en": {
+    "title": "Immaterial Presences",
+    "body": "<p>Since the emergence of abstract painting in Morocco in the late 1950s, notions of abstraction, reality, and representation have evolved considerably. From the 1980s onwards, painting incorporated various forms of abstraction, combining references to art history and individual artistic trajectories. This multiplicity of references, characteristic of the period, reveals a plurality of ideas and approaches to abstraction.</p><p>Despite their differences, the paintings brought together here reveal a shared enquiry into the relationship between materiality and immateriality. They question painting itself and invite us to rediscover its essence. Some artists draw upon the physical properties of the medium to convey a tangible presence. For them, the act of painting is both a technical and sensorial experience, involving surface, tool, and gesture. Other artists, by contrast, explore the dematerialisation of form. Their works seek to make the invisible perceptible – through optical effects, light vibrations, movement, or breath. Through matter, they open a path towards the immaterial.</p>"
+  },
+  "ar": {
+    "title": "تواجدات لا مادية",
+    "body": "<p>منذ ظهور الرسم التجريدي في المغرب في أواخر خمسينيات القرن الماضي، تطورت مفاهيم التجريد والواقع بشكل كبير. وابتداءً من الثمانينيات، تضمّن الرسم أشكالًا متنوعة من التجريد، مازجًا بين إشارات إلى تاريخ الفن ومسارات فنية فردية. يكشف هذا التعدد في الإشارات، الذي ميّز تلك الحقبة، عن تعدد في مفاهيم ومناهج التجريد.</p><p>على الرغم من اختلافاتها، تكشف اللوحات المعروضة هنا عن تساؤل مشترك بين مؤلفيها حول العلاقة بين المادية واللامادية. فهي بذلك تسائل الرسم نفسه وتدعو إلى إعادة اكتشاف جوهره. يستغل بعض الفنانين الخصائص الفيزيائية للوسيط للإيحاء بحضور ملموس. فبالنسبة لهم، يُعدّ فعل الرسم تجربة تقنية وحسية في آن واحد، تستخدم السطح المعتمد والأداة والحركة. على النقيض من ذلك، يستكشف فنانون آخرون تجريد الأشكال من ماديتها. تسعى أعمالهم إلى جعل اللامرئي ملموسًا: التأثيرات البصرية، والاهتزازات الضوئية، والحركة أو النَفَس. من خلال المادة، يفتحون معبرًا نحو اللامادي.</p>"
+  },
+  "related_pages": [
+    { "type": "pour-aller-plus-loin", "slug": null, "label": { "fr": "Pour aller plus loin", "en": "Further reading", "ar": "لمعرفة المزيد" } },
+    { "type": "cartel", "slug": "rabi", "label": { "fr": "Abdelkébir Rabi'", "en": "Abdelkébir Rabi'", "ar": "عبد الكبير ربيع" } },
+    { "type": "focus", "slug": "rabi", "label": { "fr": "Focus — Abdelkébir Rabi'", "en": "Focus — Abdelkébir Rabi'", "ar": "تركيز — عبد الكبير ربيع" } }
+  ]
+}

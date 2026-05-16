@@ -1,0 +1,25 @@
+{
+  "type": "texte-salle",
+  "chapter": "ch8-2",
+  "chapter_label": {
+    "fr": "Chapitre 8.2",
+    "en": "Chapter 8.2",
+    "ar": "الفصل 8.2"
+  },
+  "fr": {
+    "title": "Matérialités variables",
+    "body": "<p>Certains artistes explorent la peinture à travers le pouvoir expressif des matériaux, ainsi que le caractère physique et sensible de l'œuvre elle-même. Leurs peintures ne se limitent pas au regard, puisqu'elles sollicitent une perception qui passe également par la sensation et l'émotion. Le spectateur ne regarde plus simplement l'œuvre, il la ressent, en s'immergeant dans des compositions où les couches de matière, les textures et les éléments narratifs constituent un ensemble indissociable. La surface de l'œuvre est envisagée comme un espace d'accumulation et de révélation d'un contenu, qui est symboliquement et matériellement enveloppé dans la matière. Ce contenu renvoie à des notions telles que la perte, l'oubli, l'effacement ou le refoulé, interrogeant ainsi la perception et la mémoire. Toutefois, la présence qui se dégage de ces œuvres ne repose pas uniquement sur la matière. En effet, ces peintures conservent une relation avec le monde extérieur, mais l'évocation des paysages, des lieux ou des architectures se fait par des lignes insaisissables, suggérant une correspondance lointaine entre l'espace du tableau et la réalité.</p>"
+  },
+  "en": {
+    "title": "Variable Materialities",
+    "body": "<p>Some artists explore painting through the expressive power of materials, as well as the physical and sensorial nature of the work itself. Their paintings are not limited to visual perception; they engage the viewer through sensation and emotion. Viewers no longer merely look at the work, they feel it, immersing themselves in compositions where layers of material, textures, and narrative elements form an inseparable whole. The surface of the work is conceived as a space of accumulation and revelation, where its content is both materially and symbolically embedded in the matter. This content refers to notions such as loss, oblivion, erasure, and repression, raising questions about perception and memory. Yet the presence emanating from these works is not based solely on materiality. The paintings do maintain a connection to the external world, but landscapes, places, or architectures are suggested through elusive lines, implying a distant correspondence between the space of the canvas and reality itself.</p>"
+  },
+  "ar": {
+    "title": "ماديات متغيرة",
+    "body": "<p>يستكشف بعض الفنانين الرسم من خلال القوة التعبيرية للمواد، بالإضافة إلى الطبيعة المادية والحسية للعمل الفني نفسه. لا تقتصر لوحاتهم على النظر، بل تستدعي إدراكًا يمر أيضًا عبر الإحساس والعاطفة. لم يعد المشاهد ينظر إلى العمل فحسب؛ بل يشعر به، منغمسًا في تركيبات حيث تشكل طبقات المواد والأنسجة والعناصر السردية كلاً لا يتجزأ. يُنظر إلى سطح العمل الفني كمساحة لتراكم وكشف محتوى، مغلف رمزيًا وماديًا في المادة. يشير هذا المحتوى إلى مفاهيم مثل الفقدان والنسيان والمحو أو الأشياء المكبوتة، مما يثير تساؤلات حول الإدراك والذاكرة. ومع ذلك، فإن الوجود المنبعث من هذه الأعمال لا يعتمد فقط على المادة نفسها. في الواقع، تحتفظ هذه اللوحات بعلاقة مع العالم الخارجي، لكن استحضار المناظر الطبيعية والأماكن أو المباني يتم من خلال خطوط مراوغة، مما يوحي بشبه توافق بعيد بين فضاء اللوحة والواقع.</p>"
+  },
+  "related_pages": [
+    { "type": "pour-aller-plus-loin", "slug": null, "label": { "fr": "Pour aller plus loin", "en": "Further reading", "ar": "لمعرفة المزيد" } },
+    { "type": "cartel", "slug": "bellamine", "label": { "fr": "Fouad Bellamine", "en": "Fouad Bellamine", "ar": "فؤاد بلامين" } }
+  ]
+}

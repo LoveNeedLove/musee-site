@@ -1,0 +1,40 @@
+{
+  "type": "cartel",
+  "chapter": "ch8-1",
+  "chapter_label": {
+    "fr": "Chapitre 8.1",
+    "en": "Chapter 8.1",
+    "ar": "الفصل 8.1"
+  },
+  "slug": "rabi",
+  "image": "images/ch8-1/RABI-28573.jpg",
+  "fr": {
+    "title_work": "Avez-vous jamais vu la couleur des ténèbres à la lumière d'une flamme ?",
+    "artist": "Abdelkébir Rabi' (né en 1944)",
+    "medium": "Huile sur toile",
+    "dimensions": "165 × 135 cm",
+    "collection": "N° inv 28573",
+    "extended_text": "<p>Dans la peinture d'Abdelkébir Rabi', chaque geste est essentiel et structurant. Il ne se limite pas à composer l'image, mais ouvre aussi un espace. Un ensemble de coups de pinceau condensés forme un grand signe noir qui rompt la continuité du fond immaculé. Cette présence peut évoquer la calligraphie orientale. La composition en rappelle le principe fondamental de l'équilibre entre vide et plein, visible et invisible, ombre et lumière. Cette tension, présente d'abord dans l'esprit du peintre, s'exprime ensuite sur la toile. Les titres de ses œuvres ne visent pas à raconter une histoire, mais accompagnent une réflexion sur l'acte même de peindre. La peinture d'Abdelkébir Rabi', profondément philosophique et spirituelle, cherche à exprimer la dimension immatérielle contenue dans les principes d'équilibre qui structurent le monde.</p>"
+  },
+  "en": {
+    "title_work": "Have you ever seen the colour of darkness in the light of a flame?",
+    "artist": "Abdelkébir Rabi' (born in 1944)",
+    "medium": "Oil on canvas",
+    "dimensions": "165 × 135 cm",
+    "collection": "N° inv 28573",
+    "extended_text": "<p>In Abdelkébir Rabi's painting, every stroke is essential and structuring. He does not merely compose the image, but also opens up a space. A series of condensed brushstrokes form a large black sign that breaks the continuity of the pristine background. This presence is reminiscent of Eastern calligraphy, recalling its fundamental principle of balance between empty and full, visible and invisible, shadow and light. This tension, first present in the painter's mind, is then expressed on the canvas. The titles of his works are not intended to tell a story, but to accompany a reflection on the very act of painting. Profoundly philosophical and spiritual, Abdelkébir Rabi's painting seeks to express the immaterial dimension contained within the principles of equilibrium that structure the world.</p>"
+  },
+  "ar": {
+    "title_work": "هل سبق لك أن رأيت لون الظلام في ضوء اللهب؟",
+    "artist": "عبد الكبير ربيع (مواليد 1944)",
+    "medium": "صباغة زيتية على قماش",
+    "dimensions": "165 × 135 cm",
+    "collection": "N° inv 28573",
+    "extended_text": "<p>في لوحات عبد الكبير ربيع، تُعَدُّ كل حركة جوهرية وهيكلية. فهي لا تقتصر على تشكيل الصورة، بل تفتح أيضًا فضاءً جديدًا. تُشكّل سلسلة من ضربات الفرشاة المكثفة علامة سوداء كبيرة تكسر استمرارية الخلفية النقية الناصعة. وقد يستحضر هذا المشهد فن الخط الشرقي. ويُذكِّر تكوينه بمبدئه الجوهري القائم على التوازن بين الفراغ والامتلاء، أو بين المرئي وغير المرئي، أو بين الظل والنور. هذه التوترات، الحاضرة أولًا في ذهن الرسام، تتجلى لاحقًا على سطح اللوحة. أما عناوين أعماله فلا تهدف إلى سرد قصة، بل ترافق تأملًا في فعل الرسم ذاته. إنَّ عمل عبد الكبير ربيع، العميق فلسفيًا وروحيًا، يسعى إلى التعبير عن البُعد اللامادي الكامن في مبادئ التوازن التي تهيكل العالم.</p>"
+  },
+  "related_pages": [
+    { "type": "texte-salle", "slug": null, "label": { "fr": "Texte de salle", "en": "Room text", "ar": "نص القاعة" } },
+    { "type": "pour-aller-plus-loin", "slug": null, "label": { "fr": "Pour aller plus loin", "en": "Further reading", "ar": "لمعرفة المزيد" } },
+    { "type": "focus", "slug": "rabi", "label": { "fr": "Focus — Abdelkébir Rabi'", "en": "Focus — Abdelkébir Rabi'", "ar": "تركيز — عبد الكبير ربيع" } }
+  ]
+}
